@@ -229,6 +229,7 @@ const PRODUCTS = [
   {
     id: 'wavy-cloud-cot', section: 'beds', price: 8500,
     images: ['wavy-cloud-cot.jpg', 'wavy-cloud-cot-room.jpg', 'wavy-cloud-cot-size.jpg'],
+    colorImages: { dark: 'wavy-cloud-cot-dark.jpg', black: 'wavy-cloud-cot-black.jpg', white: 'wavy-cloud-cot-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Wavy Cloud Cot', ar: 'سرير الغيمة المتموجة' },
     desc: {
