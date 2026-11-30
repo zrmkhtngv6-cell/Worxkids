@@ -411,6 +411,7 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'scallop-crib', section: 'beds', price: 0,
     images: ['scallop-crib.jpg', 'scallop-crib-room.jpg', 'scallop-crib-size.jpg'],
+    colorImages: { dark: 'scallop-crib-dark.jpg', black: 'scallop-crib-black.jpg', white: 'scallop-crib-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Scallop Storage Crib', ar: 'سرير الرضيع بالحواف المتموجة' },
     desc: {
