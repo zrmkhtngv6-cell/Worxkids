@@ -338,6 +338,7 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'scallop-changing-dresser', section: 'wardrobes', price: 0,
     images: ['scallop-changing-dresser.jpg', 'scallop-changing-dresser-room.jpg', 'scallop-changing-dresser-size.jpg'],
+    colorImages: { dark: 'scallop-changing-dresser-dark.jpg', black: 'scallop-changing-dresser-black.jpg', white: 'scallop-changing-dresser-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Scallop Changing Dresser', ar: 'ترابيزة التغيير بالحواف المتموجة' },
     desc: {
