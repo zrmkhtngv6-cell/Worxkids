@@ -51,6 +51,7 @@ const SECTIONS = [
 //   badge  optional label on the photo, e.g. { en: 'New', ar: 'جديد' }
 //   images photos in assets/img/products/ (square photos look best). The first is the main photo,
 //          the second shows when hovering, and all of them appear in the product details.
+//   colorImages optional photos per colour, e.g. { dark: 'x-dark.jpg', white: 'x-white.jpg' }: shown when that colour is picked
 //   desc   short text for the product card
 //   long   optional longer text for the product details window
 //   details optional bullet points (size, material...) for the product details window
@@ -466,6 +467,7 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'climb-slide-set', section: 'climbing', price: 0,
     images: ['climb-slide-set.jpg', 'climb-slide-set-room.jpg', 'climb-slide-set-size.jpg'],
+    colorImages: { dark: 'climb-slide-set-dark.jpg', black: 'climb-slide-set-black.jpg', white: 'climb-slide-set-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Climb & Slide 3-in-1 Set', ar: 'طقم التسلق والتزحلق ٣ في ١' },
     desc: {

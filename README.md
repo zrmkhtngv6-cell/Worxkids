@@ -28,7 +28,7 @@ Everything is in `products.js`, in English and Arabic:
 - `COLORS` — colour options offered for every product (light wood, dark wood, white, black, custom colour). The custom colour adds `extraPrice` (500 EGP) per item to the price. Customers pick a colour in the product details window; it shows in the cart and the WhatsApp order.
 - `SECTIONS` — the shop sections (name, picture, order; `menu: true` puts a section in the menu under the logo)
 - `ROOMS` — the "Rooms we've designed" gallery: one entry per kids' room, photos in `assets/img/rooms/`. Empty = "photos coming soon".
-- `PRODUCTS` — one entry per product, with the `section` it belongs to. `price: null` shows "Price on request" with an "Ask on WhatsApp" button instead of "Add to cart". `oldPrice` shows a crossed-out sale price.
+- `PRODUCTS` — one entry per product, with the `section` it belongs to. Optional `colorImages` ({ dark, black, white }) shows a matching photo when that colour is picked. `price: null` shows "Price on request" with an "Ask on WhatsApp" button instead of "Add to cart". `oldPrice` shows a crossed-out sale price.
 - Photos go in `assets/img/products/` (square works best); list the file names in the product's `images` (first = main photo, second = hover photo).
 
 ## Arabic version

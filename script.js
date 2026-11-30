@@ -256,7 +256,11 @@ const colorLabel = (colorId, note) => {
   const c = colorById[colorId] || COLORS[0];
   return c.extra ? `${c.name[lang]}${note ? `: ${note}` : ''} (${t.colorExtra(c.extraPrice || 0)})` : c.name[lang];
 };
+let colorProduct = null;
+// Photo for a product in a colour: its colour photo if there is one, else the main photo
+const colorPhoto = (p, color) => (p.colorImages && p.colorImages[color]) || p.images[0];
 function renderColors(p) {
+  colorProduct = p;
   $('pmColors').hidden = !forSale(p);
   pickedColor = COLORS[0].id;
   $('pmCustomInput').value = '';
@@ -269,6 +273,12 @@ function showColor() {
   $('pmColorName').textContent = c.extra ? `${c.name[lang]} (${t.colorExtra(c.extraPrice || 0)})` : c.name[lang];
   $('pmCustom').hidden = !c.extra;
   $('pmCustomInput').classList.remove('is-invalid');
+  // Products with colour photos show the picked colour
+  const p = colorProduct;
+  if (p && p.colorImages) {
+    $('pmImg').src = imgSrc(colorPhoto(p, pickedColor));
+    $('pmThumbs').querySelectorAll('button').forEach((b, j) => b.classList.toggle('is-active', j === 0 && !p.colorImages[pickedColor]));
+  }
 }
 $('pmColorList').addEventListener('click', e => {
   const b = e.target.closest('[data-color]');
@@ -365,7 +375,7 @@ function renderCart() {
   $('cartEmpty').hidden = !!lines.length;
   $('cartItems').innerHTML = lines.map(({ key, p, color, note, qty }) => `
     <li class="cart__item">
-      <img src="${imgSrc(p.images[0])}" alt="" width="72" height="72">
+      <img src="${imgSrc(colorPhoto(p, color))}" alt="" width="72" height="72">
       <div>
         <p class="cart__name">${esc(p.name[lang])}</p>
         <p class="cart__color"><i style="${swatchStyle(colorById[color])}"></i>${esc(colorLabel(color, note))}</p>
