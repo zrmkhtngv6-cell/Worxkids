@@ -241,6 +241,7 @@ const PRODUCTS = [
   {
     id: 'zoo-toy-keeper', section: 'shelves', price: 1200, showPrice: true,
     images: ['zoo-toy-keeper.jpg', 'zoo-toy-keeper-room.jpg', 'zoo-toy-keeper-size.jpg'],
+    colorImages: { dark: 'zoo-toy-keeper-dark.jpg', black: 'zoo-toy-keeper-black.jpg', white: 'zoo-toy-keeper-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Zoo Toy Keeper', ar: 'حديقة الألعاب' },
     desc: {
