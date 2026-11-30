@@ -449,6 +449,7 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'wave-wardrobe', section: 'wardrobes', price: 0,
     images: ['wave-wardrobe.jpg', 'wave-wardrobe-room.jpg', 'wave-wardrobe-size.jpg'],
+    colorImages: { dark: 'wave-wardrobe-dark.jpg', black: 'wave-wardrobe-black.jpg', white: 'wave-wardrobe-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Wave Wardrobe', ar: 'الدولاب المتموج' },
     desc: {
