@@ -154,6 +154,7 @@ const PRODUCTS = [
   {
     id: 'cozy-house-bed', section: 'beds', price: 10000,
     images: ['cozy-house-bed.jpg', 'cozy-house-bed-pink.jpg', 'cozy-house-bed-green.jpg', 'cozy-house-bed-size.jpg'],
+    colorImages: { light: 'cozy-house-bed-light.jpg', dark: 'cozy-house-bed-dark.jpg', black: 'cozy-house-bed-black.jpg', white: 'cozy-house-bed-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Cozy House Bed', ar: 'سرير البيت الدافئ' },
     desc: {
