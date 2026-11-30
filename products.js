@@ -315,6 +315,7 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'sunny-changing-dresser', section: 'wardrobes', price: 0,
     images: ['sunny-dresser-2.jpg', 'sunny-dresser-2-room.jpg', 'sunny-dresser-2-size.jpg'],
+    colorImages: { dark: 'sunny-dresser-2-dark.jpg', black: 'sunny-dresser-2-black.jpg', white: 'sunny-dresser-2-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Sunny Changing Dresser', ar: 'ترابيزة التغيير المشمسة' },
     desc: {
