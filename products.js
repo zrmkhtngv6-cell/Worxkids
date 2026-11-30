@@ -97,6 +97,7 @@ const PRODUCTS = [
   {
     id: 'wave-shelf', section: 'shelves', price: 800, showPrice: true,
     images: ['wave-shelf.jpg', 'wave-shelf-room.jpg', 'wave-shelf-size.jpg'],
+    colorImages: { dark: 'wave-shelf-dark.jpg', black: 'wave-shelf-black.jpg', white: 'wave-shelf-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Wave Shelf', ar: 'رف الموجة' },
     desc: {
