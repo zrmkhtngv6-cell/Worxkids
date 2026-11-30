@@ -373,6 +373,7 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'little-chef-kitchen', section: 'kitchens', price: 0,
     images: ['little-chef-kitchen.jpg', 'little-chef-kitchen-room.jpg', 'little-chef-kitchen-size.jpg'],
+    colorImages: { dark: 'little-chef-kitchen-dark.jpg', white: 'little-chef-kitchen-white.jpg', pink: 'little-chef-kitchen-pink.jpg', blue: 'little-chef-kitchen-blue.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Little Chef Play Kitchen', ar: 'مطبخ الشيف الصغير' },
     desc: {
@@ -384,8 +385,8 @@ const PRODUCTS = [
       ar: 'دع الشيف الصغير يطهو مغامرات لا تنتهي. مطبخ الشيف الصغير فيه كل ما يحتاجه الطاهي الصغير: حوض بصنبور منحني، وموقد بأربع عيون ومقابض تدور، وفرن بباب له نافذة، وغسالة بنافذة دائرية، ودولاب في المنتصف للحلل والأواني. وفي الأعلى لوح خلفي برف وخمس علاقات يعرض طعام اللعب والبرطمانات والأدوات بشكل مرتب. مصمم بالارتفاع المثالي للأطفال الصغار وبتشطيب الخشب الطبيعي الدافئ، ينمّي الخيال واللعب التمثيلي والمشاركة، ويبدو جميلاً في أي غرفة لعب أو غرفة أطفال.',
     },
     details: {
-      en: ['Size: 80 cm wide × 40 cm deep × 90 cm tall', 'Counter height 55 cm, just right for little cooks', 'Sink with tap, four-ring hob and three turning knobs', 'Oven with window door, washing machine and middle cupboard', 'Backboard with a shelf and five hooks', 'Natural wood finish', 'Utensils and play food not included', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 80 سم × عمق 40 سم × ارتفاع 90 سم', 'ارتفاع سطح العمل 55 سم، مناسب تماماً للطهاة الصغار', 'حوض بصنبور وموقد بأربع عيون وثلاثة مقابض تدور', 'فرن بباب له نافذة وغسالة ودولاب في المنتصف', 'لوح خلفي برف وخمس علاقات', 'تشطيب خشب طبيعي', 'الأدوات وطعام اللعب غير مشمولين', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 80 cm wide × 40 cm deep × 90 cm tall', 'Counter height 55 cm, just right for little cooks', 'Sink with tap, four-ring hob and three turning knobs', 'Oven with window door, washing machine and middle cupboard', 'Backboard with a shelf and five hooks', 'Natural wood, dark wood, white, pink or blue finish', 'Utensils and play food not included', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 80 سم × عمق 40 سم × ارتفاع 90 سم', 'ارتفاع سطح العمل 55 سم، مناسب تماماً للطهاة الصغار', 'حوض بصنبور وموقد بأربع عيون وثلاثة مقابض تدور', 'فرن بباب له نافذة وغسالة ودولاب في المنتصف', 'لوح خلفي برف وخمس علاقات', 'تشطيب خشب طبيعي أو خشب غامق أو أبيض أو وردي أو أزرق', 'الأدوات وطعام اللعب غير مشمولين', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
