@@ -135,6 +135,7 @@ const PRODUCTS = [
   {
     id: 'safari-car-bed', section: 'beds', price: 12000,
     images: ['safari-car-bed.jpg', 'safari-car-bed-room.jpg', 'safari-car-bed-size.jpg'],
+    colorImages: { dark: 'safari-car-bed-dark.jpg', black: 'safari-car-bed-black.jpg', white: 'safari-car-bed-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Safari Car Bed', ar: 'سرير سيارة السفاري' },
     desc: {
