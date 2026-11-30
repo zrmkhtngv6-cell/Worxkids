@@ -258,6 +258,7 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'montessori-wardrobe', section: 'wardrobes', price: 0,
     images: ['montessori-wardrobe.jpg', 'montessori-wardrobe-room.jpg', 'montessori-wardrobe-size.jpg'],
+    colorImages: { dark: 'montessori-wardrobe-dark.jpg', black: 'montessori-wardrobe-black.jpg', white: 'montessori-wardrobe-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Montessori Open Wardrobe', ar: 'دولاب مونتيسوري المفتوح' },
     desc: {
