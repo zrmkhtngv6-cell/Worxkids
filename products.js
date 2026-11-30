@@ -210,6 +210,7 @@ const PRODUCTS = [
   {
     id: 'rainbow-arch-cot', section: 'beds', price: 7000,
     images: ['rainbow-arch-cot.jpg', 'rainbow-arch-cot-room.jpg', 'rainbow-arch-cot-size.jpg'],
+    colorImages: { dark: 'rainbow-arch-cot-dark.jpg', black: 'rainbow-arch-cot-black.jpg', white: 'rainbow-arch-cot-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Rainbow Arch Cot', ar: 'سرير قوس قزح' },
     desc: {
