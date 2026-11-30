@@ -59,6 +59,7 @@ const PRODUCTS = [
   {
     id: 'fish-shelf', section: 'shelves', price: 1200, showPrice: true,
     images: ['fish-shelf.jpg', 'fish-shelf-wall.jpg', 'fish-shelf-size.jpg'],
+    colorImages: { dark: 'fish-shelf-dark.jpg', black: 'fish-shelf-black.jpg', white: 'fish-shelf-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Fish Shelf', ar: 'رف السمكة' },
     desc: {
