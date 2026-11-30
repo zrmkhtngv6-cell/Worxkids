@@ -113,6 +113,7 @@ const PRODUCTS = [
   {
     id: 'textile-bookshelf', section: 'shelves', price: 2000, showPrice: true,
     images: ['textile-bookshelf.jpg', 'textile-bookshelf-room.jpg', 'textile-bookshelf-size.jpg'],
+    colorImages: { dark: 'textile-bookshelf-dark.jpg', black: 'textile-bookshelf-black.jpg', white: 'textile-bookshelf-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Textile Book Shelves', ar: 'رفوف الكتب القماشية' },
     desc: {
