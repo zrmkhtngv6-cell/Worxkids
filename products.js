@@ -77,6 +77,7 @@ const PRODUCTS = [
   {
     id: 'house-of-books', section: 'shelves', price: 1200, showPrice: true,
     images: ['house-of-books.jpg', 'house-of-books-room.jpg', 'house-of-books-size.jpg'],
+    colorImages: { dark: 'house-of-books-dark.jpg', black: 'house-of-books-black.jpg', white: 'house-of-books-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'House of Books', ar: 'بيت الكتب' },
     desc: {
