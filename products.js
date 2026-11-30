@@ -296,6 +296,7 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'little-town-wardrobe', section: 'wardrobes', price: 0,
     images: ['little-town-wardrobe.jpg', 'little-town-wardrobe-room.jpg', 'little-town-wardrobe-size.jpg'],
+    colorImages: { dark: 'little-town-wardrobe-dark.jpg', black: 'little-town-wardrobe-black.jpg', white: 'little-town-wardrobe-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Little Town Wardrobe', ar: 'دولاب البيوت الصغيرة' },
     desc: {
