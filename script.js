@@ -257,14 +257,23 @@ const colorLabel = (colorId, note) => {
   return c.extra ? `${c.name[lang]}${note ? `: ${note}` : ''} (${t.colorExtra(c.extraPrice || 0)})` : c.name[lang];
 };
 let colorProduct = null;
+const secById = Object.fromEntries(SECTIONS.map(x => [x.id, x]));
+// Colours a product comes in: its section's list, or every colour without only: true
+const productColors = p => {
+  const ids = (secById[p.section] || {}).colors;
+  return ids ? ids.map(id => colorById[id]).filter(Boolean) : COLORS.filter(c => !c.only);
+};
 // Photo for a product in a colour: its colour photo if there is one, else the main photo
 const colorPhoto = (p, color) => (p.colorImages && p.colorImages[color]) || p.images[0];
 function renderColors(p) {
   colorProduct = p;
   $('pmColors').hidden = !forSale(p);
-  pickedColor = COLORS[0].id;
+  const list = productColors(p);
+  pickedColor = list[0].id;
   $('pmCustomInput').value = '';
-  $('pmColorList').innerHTML = COLORS.map(c => `<button type="button" class="color-btn" data-color="${c.id}" style="${swatchStyle(c)}" aria-label="${esc(c.name[lang])}" title="${esc(c.name[lang])}"></button>`).join('');
+  $('pmColorNote').hidden = !p.colorNote;
+  $('pmColorNote').textContent = p.colorNote ? p.colorNote[lang] : '';
+  $('pmColorList').innerHTML = list.map(c => `<button type="button" class="color-btn" data-color="${c.id}" style="${swatchStyle(c)}" aria-label="${esc(c.name[lang])}" title="${esc(c.name[lang])}"></button>`).join('');
   showColor();
 }
 function showColor() {

@@ -395,6 +395,7 @@ h3 { font-size: 1.3rem; }
 .colors__custom input:focus { outline: none; border-color: var(--sky); }
 .colors__custom input.is-invalid { border-color: var(--coral); }
 .colors__note { margin: 0; font-size: .88rem; color: var(--coral-dark); }
+#pmColorNote { margin-top: .7rem; color: var(--ink); }
 .cart__color { margin: 0; font-size: .88rem; color: var(--ink-soft); display: flex; align-items: center; gap: .4rem; }
 .cart__color i { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--line); display: inline-block; flex: none; }
 @media (max-width: 760px) {

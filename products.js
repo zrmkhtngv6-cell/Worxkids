@@ -26,17 +26,21 @@ const COLORS = [
   { id: 'dark', swatch: '#7a4e2d', name: { en: 'Dark wood', ar: 'خشب غامق' } },
   { id: 'white', swatch: '#ffffff', name: { en: 'White', ar: 'أبيض' } },
   { id: 'black', swatch: '#1f1d1d', name: { en: 'Black', ar: 'أسود' } },
+  // only: true means the colour is offered only in sections that list it in their colors
+  { id: 'pink', swatch: '#f2a9b6', only: true, name: { en: 'Pink', ar: 'وردي' } },
+  { id: 'blue', swatch: '#5b8bb8', only: true, name: { en: 'Blue', ar: 'أزرق' } },
   { id: 'custom', swatch: 'conic-gradient(#ff6b5b, #ffc23d, #3cc79a, #4cb4e7, #a48cf0, #ff6b5b)', extra: true, extraPrice: 500, name: { en: 'Custom colour', ar: 'لون حسب الطلب' } },
 ];
 
 // Shop sections, in the order they appear. Each section has a picture in assets/img/products/.
 //   menu: true also puts the section in the menu under the logo
+//   colors: [...] sets which colours the section's products come in (default: every colour without only: true)
 //   furniture: true also lists it under "Ready-made kids' furniture" in the Kids' Rooms area
 const SECTIONS = [
   { id: 'shelves', img: 'bookshelf.svg', menu: true, furniture: true, name: { en: 'Shelves & Bookcases', ar: 'رفوف ومكتبات' } },
   { id: 'beds', img: 'house-bed.svg', menu: true, furniture: true, name: { en: "Kids' Beds", ar: 'سراير أطفال' } },
   { id: 'wardrobes', img: 'wardrobe.svg', menu: true, furniture: true, name: { en: 'Wardrobes & Changing Tables', ar: 'دواليب وترابيزات تغيير' } },
-  { id: 'kitchens', img: 'play-kitchen.svg', menu: true, name: { en: 'Play Kitchens & Play Shops', ar: 'مطابخ ومحلات لعب' } },
+  { id: 'kitchens', img: 'play-kitchen.svg', menu: true, colors: ['light', 'dark', 'white', 'pink', 'blue', 'custom'], name: { en: 'Play Kitchens & Play Shops', ar: 'مطابخ ومحلات لعب' } },
   { id: 'climbing', img: 'climbing-triangle.svg', menu: true, name: { en: 'Climbing Sets, Arches & Rockers', ar: 'ألعاب التسلق والأقواس والهزازات' } },
   { id: 'baby', img: 'baby-toys.svg', name: { en: 'Baby & Toddler Wooden Toys', ar: 'ألعاب خشبية للرضع والأطفال الصغار' } },
   { id: 'tables', img: 'table-chairs.svg', name: { en: "Kids' Tables, Chairs & Easels", ar: 'طاولات وكراسي وحوامل رسم للأطفال' } },
@@ -407,6 +411,8 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'cottage-kitchen', section: 'kitchens', price: 0,
     images: ['cottage-kitchen.jpg', 'cottage-kitchen-room.jpg', 'cottage-kitchen-size.jpg'],
+    colorImages: { dark: 'cottage-kitchen-dark.jpg', white: 'cottage-kitchen-white.jpg', blue: 'cottage-kitchen-blue.jpg', pink: 'cottage-kitchen-pink.jpg' },
+    colorNote: { en: 'The under-sink curtain colour is optional: choose any colour you like and tell us in your order.', ar: 'لون ستارة تحت الحوض اختياري: اختر اللون الذي تحبه واذكره في طلبك.' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Cottage Play Kitchen', ar: 'مطبخ الكوخ للأطفال' },
     desc: {
@@ -418,8 +424,8 @@ const PRODUCTS = [
       ar: 'أضف دفء وسحر الأكواخ الريفية إلى غرفة اللعب. مطبخ الكوخ للأطفال يعلوه سقف خشبي متموج ورفان مفتوحان لطعام اللعب والأكواب والحلل الصغيرة. وفي الأسفل حوض أبيض بطراز ريفي مع صنبور بجانب موقد بأربع عيون ومقابض تدور، وفرن بباب له نافذة ورف بالداخل. ستارة برتقالية ناعمة تخفي دولاباً تحت الحوض للحلل والألعاب. مصنوع بالارتفاع المناسب للطهاة الصغار من الخشب الطبيعي الدافئ، ليدعو إلى ساعات من الطبخ والتقديم واللعب التخيلي.',
     },
     details: {
-      en: ['Size: 80 cm wide × 36 cm deep × 100 cm tall', 'Counter height 60 cm, just right for little cooks', 'White sink (30 × 20 × 12 cm) with a tap', 'Four-ring hob (28 × 20 cm) with four turning knobs', 'Oven with window door and shelf (inside 30 × 28 × 20 cm)', 'Curtained cupboard under the sink and two open shelves', 'Natural wood finish', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 80 سم × عمق 36 سم × ارتفاع 100 سم', 'ارتفاع سطح العمل 60 سم، مناسب تماماً للطهاة الصغار', 'حوض أبيض (30 × 20 × 12 سم) بصنبور', 'موقد بأربع عيون (28 × 20 سم) وأربعة مقابض تدور', 'فرن بباب له نافذة ورف (من الداخل 30 × 28 × 20 سم)', 'دولاب بستارة تحت الحوض ورفان مفتوحان', 'تشطيب خشب طبيعي', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 80 cm wide × 36 cm deep × 100 cm tall', 'Counter height 60 cm, just right for little cooks', 'White sink (30 × 20 × 12 cm) with a tap', 'Four-ring hob (28 × 20 cm) with four turning knobs', 'Oven with window door and shelf (inside 30 × 28 × 20 cm)', 'Curtained cupboard under the sink and two open shelves', 'Under-sink curtain colour is optional', 'Natural wood, white, pink or blue finish', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 80 سم × عمق 36 سم × ارتفاع 100 سم', 'ارتفاع سطح العمل 60 سم، مناسب تماماً للطهاة الصغار', 'حوض أبيض (30 × 20 × 12 سم) بصنبور', 'موقد بأربع عيون (28 × 20 سم) وأربعة مقابض تدور', 'فرن بباب له نافذة ورف (من الداخل 30 × 28 × 20 سم)', 'دولاب بستارة تحت الحوض ورفان مفتوحان', 'لون ستارة تحت الحوض اختياري', 'تشطيب خشب طبيعي أو أبيض أو وردي أو أزرق', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
