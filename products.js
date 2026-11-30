@@ -191,6 +191,7 @@ const PRODUCTS = [
   {
     id: 'little-nest-cot', section: 'beds', price: 8000,
     images: ['little-nest-cot.jpg', 'little-nest-cot-room.jpg', 'little-nest-cot-size.jpg'],
+    colorImages: { dark: 'little-nest-cot-dark.jpg', black: 'little-nest-cot-black.jpg', white: 'little-nest-cot-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Little Nest Cot', ar: 'سرير العش الصغير' },
     desc: {
