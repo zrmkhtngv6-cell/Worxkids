@@ -393,6 +393,7 @@ const PRODUCTS = [
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
     id: 'little-chef-set', section: 'kitchens', price: 0,
     images: ['little-chef-set.jpg', 'little-chef-set-room.jpg', 'little-chef-set-size.jpg'],
+    colorImages: { dark: 'little-chef-set-dark.jpg', white: 'little-chef-set-white.jpg', pink: 'little-chef-set-pink.jpg', blue: 'little-chef-set-blue.jpg' },
     badge: { en: 'New', ar: 'جديد' },
     name: { en: 'Little Chef Kitchen & Fridge Set', ar: 'طقم مطبخ وثلاجة الشيف الصغير' },
     desc: {
@@ -404,8 +405,8 @@ const PRODUCTS = [
       ar: 'كل ما يحتاجه الشيف الصغير لمطبخ كامل خاص به. يجمع هذا الطقم مطبخ الشيف الصغير بحوضه وموقده ذي العيون الأربع وفرنه وغسالته ودولابه، مع ثلاجة طويلة متناسقة ببابين ورفوف بالداخل لطعام اللعب والحليب والحلويات. جنباً إلى جنب، يكوّنان مطبخاً تخيلياً كاملاً يخزّن فيه الأطفال المشتريات ويغسلون ويطبخون ويقدّمون الطعام، وهم يتعلمون من خلال اللعب التمثيلي. مصنوع بارتفاع الطفل من الخشب الطبيعي الدافئ بأرجل مائلة متينة، ليكون قلب أي غرفة لعب.',
     },
     details: {
-      en: ['Total size: 120 cm wide × 40 cm deep × 90 cm tall', 'Play kitchen: 80 cm wide, counter height 55 cm', 'Fridge: 40 cm wide with two doors and shelves inside', 'Sink with tap, four-ring hob, oven, washing machine and cupboard', 'Backboard with a shelf and five hooks', 'Natural wood finish', 'Utensils and play food not included', 'Free delivery in Cairo'],
-      ar: ['المقاس الكلي: عرض 120 سم × عمق 40 سم × ارتفاع 90 سم', 'المطبخ: عرض 80 سم، ارتفاع سطح العمل 55 سم', 'الثلاجة: عرض 40 سم ببابين ورفوف بالداخل', 'حوض بصنبور وموقد بأربع عيون وفرن وغسالة ودولاب', 'لوح خلفي برف وخمس علاقات', 'تشطيب خشب طبيعي', 'الأدوات وطعام اللعب غير مشمولين', 'توصيل مجاني داخل القاهرة'],
+      en: ['Total size: 120 cm wide × 40 cm deep × 90 cm tall', 'Play kitchen: 80 cm wide, counter height 55 cm', 'Fridge: 40 cm wide with two doors and shelves inside', 'Sink with tap, four-ring hob, oven, washing machine and cupboard', 'Backboard with a shelf and five hooks', 'Natural wood, dark wood, white, pink or blue finish', 'Utensils and play food not included', 'Free delivery in Cairo'],
+      ar: ['المقاس الكلي: عرض 120 سم × عمق 40 سم × ارتفاع 90 سم', 'المطبخ: عرض 80 سم، ارتفاع سطح العمل 55 سم', 'الثلاجة: عرض 40 سم ببابين ورفوف بالداخل', 'حوض بصنبور وموقد بأربع عيون وفرن وغسالة ودولاب', 'لوح خلفي برف وخمس علاقات', 'تشطيب خشب طبيعي أو خشب غامق أو أبيض أو وردي أو أزرق', 'الأدوات وطعام اللعب غير مشمولين', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
