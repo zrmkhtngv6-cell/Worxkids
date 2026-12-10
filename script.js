@@ -266,7 +266,8 @@ if (renderShop()) requestAnimationFrame(() => $('shop').scrollIntoView());
   if (!slides.length) return;
   let cur = 0;
   let timer = null;
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // No automatic turning with reduced motion, or on phones, where each slide has its own height
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 760px)').matches;
   $('slideDots').innerHTML = slides.map((_, i) => `<button type="button" aria-label="${esc(t.slide(i + 1, slides.length))}"></button>`).join('');
   const dots = [...$('slideDots').children];
   const go = i => {
@@ -274,7 +275,7 @@ if (renderShop()) requestAnimationFrame(() => $('shop').scrollIntoView());
     slides.forEach((sl, j) => {
       sl.classList.toggle('is-active', j === cur);
       sl.setAttribute('aria-hidden', j !== cur);
-      sl.querySelectorAll('a').forEach(a => { a.tabIndex = j === cur ? 0 : -1; });
+      [sl, ...sl.querySelectorAll('a')].filter(el => el.matches('a')).forEach(a => { a.tabIndex = j === cur ? 0 : -1; });
     });
     dots.forEach((d, j) => d.setAttribute('aria-current', j === cur));
   };
