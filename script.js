@@ -6,6 +6,9 @@ const lang = document.documentElement.lang === 'ar' ? 'ar' : 'en';
 const STRINGS = {
   en: {
     openMenu: 'Open menu', closeMenu: 'Close menu',
+    searchTitle: q => (q ? `Results for “${q}”` : 'All products'),
+    designRoom: 'Design a room with us', allSections: 'All sections', newLabel: 'New', kidsRooms: "Kids' Rooms", shopNow: 'Shop now',
+    slide: (n, total) => `Slide ${n} of ${total}`,
     products: n => `${n} product${n === 1 ? '' : 's'}`,
     money: n => `${n.toLocaleString('en-US')} EGP`,
     hidden: 'xxxx EGP',
@@ -48,6 +51,9 @@ const STRINGS = {
   },
   ar: {
     openMenu: 'فتح القائمة', closeMenu: 'إغلاق القائمة',
+    searchTitle: q => (q ? `نتائج البحث عن «${q}»` : 'كل المنتجات'),
+    designRoom: 'صمّم غرفة معنا', allSections: 'كل الأقسام', newLabel: 'جديد', kidsRooms: 'غرف الأطفال', shopNow: 'تسوق الآن',
+    slide: (n, total) => `الشريحة ${n} من ${total}`,
     products: n => (n === 2 ? 'منتجان' : n >= 3 && n <= 10 ? `${n} منتجات` : `${n} منتج`),
     money: n => `${n.toLocaleString('en-US')} ج.م`,
     hidden: 'xxxx ج.م',
@@ -141,10 +147,15 @@ const cardHtml = p => `
     </div>
   </article>`;
 
-// ---------- Shop: section grid and section pages (#shop/<section id>) ----------
+// ---------- Shop: section grid and section pages (#shop/<section or collection id>, #search?q=…) ----------
 const sectionById = Object.fromEntries(SECTIONS.map(s => [s.id, s]));
 const inSection = id => PRODUCTS.filter(p => p.section === id);
 const sectionCount = id => { const n = inSection(id).length; return n ? t.products(n) : t.comingSoon; };
+const collectionById = Object.fromEntries(COLLECTIONS.map(c => [c.id, c]));
+const collectionItems = c => (c.products
+  ? c.products.map(id => byId[id]).filter(Boolean)
+  : PRODUCTS.slice(-(c.newest || PRODUCTS.length)).reverse());
+const stocked = SECTIONS.filter(s => inSection(s.id).length);
 
 $('sections').innerHTML = SECTIONS.map(s => `
   <li><a href="#shop/${esc(s.id)}" class="sec-tile">
@@ -153,34 +164,145 @@ $('sections').innerHTML = SECTIONS.map(s => `
     <span class="sec-tile__count">${sectionCount(s.id)}</span>
   </a></li>`).join('');
 
-// Sections marked menu: true go in the menu under the logo
-$('catsMenu').querySelector('.cats__after').insertAdjacentHTML('beforebegin', SECTIONS.filter(s => s.menu)
-  .map(s => `<li><a href="#shop/${esc(s.id)}" data-nav="${esc(s.id)}">${esc(s.name[lang])}</a></li>`).join(''));
+// Menu drop-downs: "Shop by room" (collections with room: true) and "Shop by product" (sections with products)
+const rooms = COLLECTIONS.filter(c => c.room);
+$('dropRooms').innerHTML = rooms.map(c => `<li><a href="#shop/${esc(c.id)}" data-nav="${esc(c.id)}">${esc(c.name[lang])}</a></li>`).join('')
+  + `<li><a href="#rooms">${esc(t.designRoom)}</a></li>`;
+$('dropProducts').innerHTML = stocked.map(s => `<li><a href="#shop/${esc(s.id)}" data-nav="${esc(s.id)}">${esc(s.name[lang])}</a></li>`).join('')
+  + `<li><a href="#shop" data-nav="home">${esc(t.allSections)}</a></li>`;
+const dropBtns = [...document.querySelectorAll('.drop-btn')];
+const closeDrops = except => dropBtns.forEach(b => { if (b !== except) b.setAttribute('aria-expanded', 'false'); });
+dropBtns.forEach(b => b.addEventListener('click', () => {
+  const open = b.getAttribute('aria-expanded') !== 'true';
+  closeDrops(b);
+  b.setAttribute('aria-expanded', open);
+}));
+document.addEventListener('click', e => { if (!e.target.closest('.has-drop')) closeDrops(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrops(); });
+$('catsNav').addEventListener('click', e => { if (e.target.closest('a')) closeDrops(); });
 
+// Round category icons under the menu: New, each section with products, Kids' Rooms
+const firstPhoto = id => (inSection(id)[0] || {}).images;
+$('circles').innerHTML = `<li><a href="#shop/new" class="circle circle--new"><span class="circle__img"><b>${esc(t.newLabel)}</b></span><span class="circle__name">${esc(collectionById.new.name[lang])}</span></a></li>`
+  + stocked.map(s => `<li><a href="#shop/${esc(s.id)}" class="circle"><span class="circle__img"><img src="${imgSrc(s.photo || firstPhoto(s.id)[0])}" alt="" width="200" height="200" loading="lazy"></span><span class="circle__name">${esc((s.short || s.name)[lang])}</span></a></li>`).join('')
+  + `<li><a href="#rooms" class="circle"><span class="circle__img"><img src="${imgSrc('scallop-wardrobe-room.jpg')}" alt="" width="200" height="200" loading="lazy"></span><span class="circle__name">${esc(t.kidsRooms)}</span></a></li>`;
+
+// New arrivals row and "Shop by room" tiles
+$('newRow').innerHTML = collectionItems(collectionById.new).map(cardHtml).join('');
+$('roomTiles').innerHTML = rooms.map(c => `
+  <li><a href="#shop/${esc(c.id)}" class="room-tile">
+    <img src="${imgSrc(c.img)}" alt="" width="900" height="900" loading="lazy">
+    <span class="room-tile__text"><strong>${esc(c.name[lang])}</strong>${c.blurb ? `<span>${esc(c.blurb[lang])}</span>` : ''}<em>${esc(t.shopNow)} ${lang === 'ar' ? '‹' : '›'}</em></span>
+  </a></li>`).join('');
+
+// Search: matches words in English and Arabic names, descriptions and section names
+const norm = str => String(str).toLowerCase()
+  .replace(/[ً-ْـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/['’]/g, '');
+const searchText = Object.fromEntries(PRODUCTS.map(p => {
+  const sec = sectionById[p.section];
+  return [p.id, norm([p.name.en, p.name.ar, p.desc.en, p.desc.ar, sec && sec.name.en, sec && sec.name.ar, sec && sec.short && sec.short.en, sec && sec.short && sec.short.ar].join(' '))];
+}));
+const searchProducts = (q, cat) => {
+  const words = norm(q).split(/\s+/).filter(Boolean);
+  return PRODUCTS.filter(p => (!cat || p.section === cat) && words.every(w => searchText[p.id].includes(w)));
+};
+$('searchCat').insertAdjacentHTML('beforeend', stocked.map(s => `<option value="${esc(s.id)}">${esc(s.name[lang])}</option>`).join(''));
+$('searchForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const q = $('searchInput').value.trim();
+  const cat = $('searchCat').value;
+  const hash = q ? `#search?q=${encodeURIComponent(q)}${cat ? `&c=${cat}` : ''}` : cat ? `#shop/${cat}` : '#shop';
+  if (location.hash === hash) { if (renderShop()) showShop(); } else location.hash = hash;
+  $('searchInput').blur();
+});
+
+// What the shop shows for the current address
+const currentView = () => {
+  const h = location.hash;
+  if (h.startsWith('#search')) {
+    const params = new URLSearchParams(h.split('?')[1] || '');
+    const q = (params.get('q') || '').trim();
+    const cat = sectionById[params.get('c')] ? params.get('c') : '';
+    $('searchInput').value = q;
+    $('searchCat').value = cat;
+    return { id: 'search', name: t.searchTitle(q), items: searchProducts(q, cat), search: true };
+  }
+  const m = h.match(/^#shop\/([\w-]+)/);
+  if (!m) return null;
+  const s = sectionById[m[1]];
+  if (s) return { id: s.id, name: s.name[lang], img: s.img, items: inSection(s.id) };
+  const c = collectionById[m[1]];
+  if (c) return { id: c.id, name: c.name[lang], img: c.img, items: collectionItems(c) };
+  return null;
+};
 const renderShop = () => {
-  const m = location.hash.match(/^#shop\/([\w-]+)/);
-  const sec = m && sectionById[m[1]];
-  $('shopHome').hidden = !!sec;
-  $('shopSection').hidden = !sec;
-  document.querySelectorAll('[data-nav]').forEach(l => l.classList.toggle('is-active', l.dataset.nav === (sec ? sec.id : location.hash === '#shop' ? 'home' : '')));
-  if (!sec) return false;
-  const items = inSection(sec.id);
-  $('secImg').src = imgSrc(sec.img);
-  $('secName').textContent = sec.name[lang];
-  $('productCount').textContent = sectionCount(sec.id);
-  $('products').innerHTML = items.map(cardHtml).join('');
-  $('secEmpty').hidden = items.length > 0;
-  $('secAsk').href = waLink(t.waSection(sec.name[lang]));
+  const v = currentView();
+  $('shopHome').hidden = !!v;
+  $('shopSection').hidden = !v;
+  document.querySelectorAll('[data-nav]').forEach(l => l.classList.toggle('is-active', l.dataset.nav === (v ? v.id : location.hash === '#shop' ? 'home' : '')));
+  if (!v) return false;
+  $('secImg').hidden = !v.img;
+  if (v.img) $('secImg').src = imgSrc(v.img);
+  $('secName').textContent = v.name;
+  $('productCount').textContent = v.items.length ? t.products(v.items.length) : v.search ? t.products(0) : t.comingSoon;
+  $('products').innerHTML = v.items.map(cardHtml).join('');
+  $('secEmpty').hidden = v.items.length > 0;
+  $('secSoon').hidden = !!v.search;
+  $('noResults').hidden = !v.search;
+  $('secAsk').href = waLink(v.search ? t.waIntro : t.waSection(v.name));
   return true;
 };
-window.addEventListener('hashchange', () => {
-  if (renderShop()) {
-    $('shop').scrollIntoView();
-    $('secName').focus({ preventScroll: true });
-  }
-});
+const showShop = () => {
+  $('shop').scrollIntoView();
+  $('secName').focus({ preventScroll: true });
+};
+window.addEventListener('hashchange', () => { if (renderShop()) showShop(); });
 // Opening a shared section link (…#shop/shelves) goes straight to that section
 if (renderShop()) requestAnimationFrame(() => $('shop').scrollIntoView());
+
+// ---------- Hero slider ----------
+(() => {
+  const slides = [...document.querySelectorAll('.slide')];
+  if (!slides.length) return;
+  let cur = 0;
+  let timer = null;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $('slideDots').innerHTML = slides.map((_, i) => `<button type="button" aria-label="${esc(t.slide(i + 1, slides.length))}"></button>`).join('');
+  const dots = [...$('slideDots').children];
+  const go = i => {
+    cur = (i + slides.length) % slides.length;
+    slides.forEach((sl, j) => {
+      sl.classList.toggle('is-active', j === cur);
+      sl.setAttribute('aria-hidden', j !== cur);
+      sl.querySelectorAll('a').forEach(a => { a.tabIndex = j === cur ? 0 : -1; });
+    });
+    dots.forEach((d, j) => d.setAttribute('aria-current', j === cur));
+  };
+  const start = () => { if (!reduce) { clearInterval(timer); timer = setInterval(() => go(cur + 1), 6000); } };
+  const stop = () => clearInterval(timer);
+  // In Arabic the arrows point the other way, so "next" moves to the left
+  $('slidePrev').addEventListener('click', () => { go(cur - 1); start(); });
+  $('slideNext').addEventListener('click', () => { go(cur + 1); start(); });
+  dots.forEach((d, j) => d.addEventListener('click', () => { go(j); start(); }));
+  const box = $('slider');
+  box.addEventListener('mouseenter', stop);
+  box.addEventListener('mouseleave', start);
+  box.addEventListener('focusin', stop);
+  box.addEventListener('focusout', start);
+  let x0 = null;
+  box.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) < 40) return;
+    const forward = lang === 'ar' ? dx > 0 : dx < 0;
+    go(cur + (forward ? 1 : -1));
+    start();
+  });
+  go(0);
+  start();
+})();
 
 // ---------- Kids' rooms: gallery, ready-made furniture, design meeting ----------
 const roomSrc = file => `assets/img/rooms/${esc(file)}`;

@@ -19,7 +19,14 @@
 </head>
 <body>
   <div class="topbar">
-    <a href="tel:+201117776327"><span class="topbar__label">توصيل مجاني داخل القاهرة · اتصل لعرض سعر مجاني</span><span class="topbar__short">عرض سعر مجاني</span> &nbsp;·&nbsp; <strong dir="ltr">+20 111 777 6327</strong></a>
+    <div class="container topbar__inner">
+      <div class="topbar__links">
+        <a href="tel:+201117776327"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>اتصل بنا</span></a>
+        <a href="https://wa.me/201117776327" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg><span>واتساب</span></a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Park+Mall,+90th+Street,+New+Cairo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>موقعنا</span></a>
+      </div>
+      <a href="index.html" class="topbar__lang" lang="en" hreflang="en">English</a>
+    </div>
   </div>
 
   <header class="header">
@@ -28,9 +35,13 @@
         <img src="assets/img/worx.png" alt="WORX" width="388" height="82">
         <span class="logo__kids" aria-hidden="true"><span>K</span><span>I</span><span>D</span><span>S</span></span>
       </a>
+      <form class="search" id="searchForm" role="search">
+        <select id="searchCat" aria-label="البحث في"><option value="">كل الأقسام</option></select>
+        <input id="searchInput" type="search" enterkeyhint="search" placeholder="بتدور على إيه؟" aria-label="ابحث في المنتجات">
+        <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"/></svg></button>
+      </form>
       <div class="header__tools">
-        <a href="index.html" class="lang-switch" lang="en" hreflang="en">English</a>
-        <a href="#contact" class="btn btn--coral header__cta">عرض سعر مجاني</a>
+        <a href="#contact" class="icon-btn" aria-label="تواصل معنا"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></a>
         <button class="cart-btn" id="cartOpen" aria-label="فتح السلة">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7V6a6 6 0 0 1 12 0v1h2.5a1 1 0 0 1 1 1.1l-1.3 12A2 2 0 0 1 18.2 22H5.8a2 2 0 0 1-2-1.9L2.5 8.1A1 1 0 0 1 3.5 7zm2 0h8V6a4 4 0 0 0-8 0zm-3.4 2 1.2 11h12.4l1.2-11z"/></svg>
           <span class="cart-btn__count" id="cartCount" hidden>0</span>
@@ -38,91 +49,101 @@
         <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="catsNav"><span></span><span></span><span></span></button>
       </div>
     </div>
-    <nav class="cats" id="catsNav" aria-label="أقسام المتجر">
+    <nav class="cats" id="catsNav" aria-label="المتجر">
       <ul id="catsMenu">
-        <li><a href="#rooms">غرف الأطفال</a></li>
-        <li><a href="#shop" data-nav="home">كل الأقسام</a></li>
-        <li class="cats__after"><a href="#contact">تواصل معنا</a></li>
+        <li><a href="#shop/new" class="cats__hot" data-nav="new">وصل حديثاً</a></li>
+        <li><a href="#faq" class="cats__hot">توصيل مجاني داخل القاهرة</a></li>
+        <li class="has-drop">
+          <button type="button" class="drop-btn" aria-expanded="false" aria-controls="dropRooms">تسوق حسب الغرفة <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="drop" id="dropRooms"></ul>
+        </li>
+        <li class="has-drop">
+          <button type="button" class="drop-btn" aria-expanded="false" aria-controls="dropProducts">تسوق حسب المنتج <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <ul class="drop" id="dropProducts"></ul>
+        </li>
+        <li><a href="#shop/beds" data-nav="beds">سراير</a></li>
+        <li><a href="#shop/kitchens" data-nav="kitchens">مطابخ لعب</a></li>
+        <li><a href="#shop/wardrobes" data-nav="wardrobes">دواليب</a></li>
+        <li><a href="#rooms">صمّم غرفة</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="top">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero__blob hero__blob--1"></div>
-      <div class="hero__blob hero__blob--2"></div>
-      <div class="container hero__inner">
-        <div>
-          <p class="eyebrow">أثاث أطفال · أماكن لعب · القاهرة الجديدة</p>
-          <h1>غرف يحبونها. <em>ولعب لا يُنسى.</em></h1>
-          <p class="lead">غرف أطفال وأماكن لعب حسب الطلب، من تصميم وتنفيذ WORX. كل قطعة مصنوعة لتناسب مساحتك، بمقاس الصغار ومتينة لتكبر معهم.</p>
-          <div class="hero__actions">
-            <a href="#contact" class="btn btn--coral">احصل على عرض سعر مجاني</a>
-            <a href="#worlds" class="btn btn--outline">شاهد ما نصنعه</a>
+    <!-- CATEGORY CIRCLES -->
+    <nav class="circles" aria-label="الأقسام">
+      <ul class="container circles__list" id="circles"></ul>
+    </nav>
+
+    <!-- MOVING STRIP -->
+    <div class="marquee" aria-label="توصيل مجاني داخل القاهرة · أي لون تحبه · صناعة يدوية في ورشة WORX">
+      <div class="marquee__track" aria-hidden="true"><span>توصيل مجاني داخل القاهرة</span><i aria-hidden="true">★</i><span>خشب فاتح أو غامق أو أبيض أو أي لون تحبه</span><i aria-hidden="true">★</i><span>صناعة يدوية في ورشة WORX</span><i aria-hidden="true">★</i><span>زورونا في معرضنا ببارك مول</span><i aria-hidden="true">★</i><span>ادفع بسهولة بإنستاباي</span><i aria-hidden="true">★</i><span>توصيل مجاني داخل القاهرة</span><i aria-hidden="true">★</i><span>خشب فاتح أو غامق أو أبيض أو أي لون تحبه</span><i aria-hidden="true">★</i><span>صناعة يدوية في ورشة WORX</span><i aria-hidden="true">★</i><span>زورونا في معرضنا ببارك مول</span><i aria-hidden="true">★</i><span>ادفع بسهولة بإنستاباي</span><i aria-hidden="true">★</i></div>
+    </div>
+
+    <!-- HERO SLIDER -->
+    <section class="slider" id="slider" aria-roledescription="carousel" aria-label="مختارات">
+      <div class="slider__track">
+        <div class="slide slide--sky is-active" aria-roledescription="شريحة">
+          <div class="slide__text">
+            <p class="slide__kicker">سراير أطفال</p>
+            <h1>سراير <em>يحلمون</em> فيها</h1>
+            <p>سراير عربية وسراير بيت وسراير أرضية وسراير رضع، مصنوعة يدوياً من الخشب وباللون اللي تختاره.</p>
+            <div class="slide__actions"><a href="#shop/beds" class="btn btn--coral">تسوق السراير</a><a href="#rooms" class="btn btn--outline">صمّم غرفة</a></div>
           </div>
+          <img class="slide__img" src="assets/img/products/safari-car-bed-room.jpg" alt="طفل يقرأ على سرير سيارة السفاري" width="900" height="900">
         </div>
-        <svg class="hero__art" viewBox="0 0 520 440" role="img" aria-label="رسم لسرير أطفال علوي بزحليقة وصناديق تخزين وكرات">
-          <circle cx="260" cy="230" r="205" fill="#fff"/>
-          <path d="M215 58 L455 72" stroke="#1f1d33" stroke-width="2"/>
-          <path d="M225 59 l20 1 -8 26z" fill="#ff6b5b"/><path d="M265 61 l20 1 -8 26z" fill="#ffc23d"/><path d="M305 63 l20 1 -8 26z" fill="#4cb4e7"/><path d="M345 65 l20 1 -8 26z" fill="#3cc79a"/><path d="M385 68 l20 1 -8 26z" fill="#a48cf0"/><path d="M425 70 l20 1 -8 26z" fill="#ff6b5b"/>
-          <rect x="80" y="80" width="110" height="88" rx="14" fill="#e1f3fc" stroke="#1f1d33" stroke-width="4"/>
-          <circle cx="160" cy="108" r="14" fill="#ffc23d"/>
-          <path d="M135 80v88M80 124h110" stroke="#1f1d33" stroke-width="4"/>
-          <path d="M440 120l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="#ffc23d"/>
-          <path d="M400 160l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#ff6b5b"/>
-          <rect x="40" y="358" width="440" height="26" rx="13" fill="#f1dcc4"/>
-          <!-- loft bed -->
-          <rect x="144" y="148" width="14" height="212" rx="5" fill="#b8875a"/>
-          <rect x="334" y="148" width="14" height="212" rx="5" fill="#b8875a"/>
-          <rect x="144" y="148" width="204" height="10" rx="5" fill="#b8875a"/>
-          <rect x="156" y="180" width="180" height="22" rx="9" fill="#fff" stroke="#1f1d33" stroke-width="3"/>
-          <rect x="160" y="168" width="46" height="20" rx="10" fill="#fff" stroke="#1f1d33" stroke-width="3"/>
-          <rect x="208" y="172" width="128" height="26" rx="11" fill="#ff6b5b"/>
-          <rect x="138" y="200" width="216" height="18" rx="6" fill="#b8875a"/>
-          <!-- ladder -->
-          <rect x="100" y="200" width="8" height="160" rx="4" fill="#8f6640"/>
-          <rect x="132" y="200" width="8" height="160" rx="4" fill="#8f6640"/>
-          <path d="M104 236h32M104 270h32M104 304h32M104 338h32" stroke="#8f6640" stroke-width="7" stroke-linecap="round"/>
-          <!-- slide -->
-          <path d="M348 204 C 405 204, 405 340, 478 348 L 478 362 C 392 362, 388 226, 348 226 Z" fill="#4cb4e7"/>
-          <path d="M348 198 C 412 198, 410 330, 478 340" stroke="#1f7fae" stroke-width="6" fill="none" stroke-linecap="round"/>
-          <!-- storage cubes -->
-          <rect x="166" y="290" width="50" height="68" rx="10" fill="#ffc23d"/>
-          <rect x="221" y="290" width="50" height="68" rx="10" fill="#3cc79a"/>
-          <rect x="276" y="290" width="50" height="68" rx="10" fill="#a48cf0"/>
-          <circle cx="191" cy="324" r="5" fill="#fff"/><circle cx="246" cy="324" r="5" fill="#fff"/><circle cx="301" cy="324" r="5" fill="#fff"/>
-          <rect x="174" y="248" width="20" height="40" rx="4" fill="#ff6b5b"/><rect x="196" y="256" width="16" height="32" rx="4" fill="#4cb4e7"/><circle cx="296" cy="272" r="16" fill="#ffc23d"/><circle cx="291" cy="268" r="2.5" fill="#1f1d33"/><circle cx="301" cy="268" r="2.5" fill="#1f1d33"/><path d="M290 277q6 5 12 0" stroke="#1f1d33" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-          <!-- balls -->
-          <circle cx="70" cy="344" r="15" fill="#ff6b5b"/>
-          <circle cx="392" cy="346" r="12" fill="#3cc79a"/>
-          <circle cx="418" cy="350" r="9" fill="#ffc23d"/>
-        </svg>
+        <div class="slide slide--sun" aria-roledescription="شريحة">
+          <div class="slide__text">
+            <p class="slide__kicker">مطابخ لعب</p>
+            <h2>شيفات صغار، <em>ومتعة</em> كبيرة</h2>
+            <p>مطابخ لعب خشبية فيها حوض وموقد وفرن وثلاجة. ودلوقتي متاحة بالوردي والأزرق كمان.</p>
+            <div class="slide__actions"><a href="#shop/kitchens" class="btn btn--coral">تسوق مطابخ اللعب</a></div>
+          </div>
+          <img class="slide__img" src="assets/img/products/little-chef-set-room.jpg" alt="طفل يطبخ في طقم مطبخ وثلاجة الشيف الصغير" width="900" height="900" loading="lazy">
+        </div>
+        <div class="slide slide--mint" aria-roledescription="شريحة">
+          <div class="slide__text">
+            <p class="slide__kicker">ألعاب التسلق</p>
+            <h2>تسلّق، اتزحلق <em>و</em>اتهز</h2>
+            <p>مثلث تسلق وزحليقة وقوس هزاز يخلّوا الأطفال النشيطين مشغولين طول اليوم.</p>
+            <div class="slide__actions"><a href="#shop/climbing" class="btn btn--coral">تسوق ألعاب التسلق</a></div>
+          </div>
+          <img class="slide__img" src="assets/img/products/climb-slide-set-room.jpg" alt="طقم التسلق والتزحلق ٣ في ١ في غرفة لعب" width="900" height="900" loading="lazy">
+        </div>
+        <div class="slide slide--lilac" aria-roledescription="شريحة">
+          <div class="slide__text">
+            <p class="slide__kicker">غرفة المولود</p>
+            <h2>بداية <em>دافية</em> لطفلك</h2>
+            <p>سراير رضع وترابيزات تغيير متناسقة مع بعض، عشان غرفة المولود كلها تبقى طقم واحد.</p>
+            <div class="slide__actions"><a href="#shop/nursery" class="btn btn--coral">تسوق غرفة المولود</a></div>
+          </div>
+          <img class="slide__img" src="assets/img/products/little-nest-cot-room.jpg" alt="أم بجانب سرير العش الصغير" width="900" height="900" loading="lazy">
+        </div>
+      </div>
+      <button type="button" class="slider__arrow slider__arrow--prev" id="slidePrev" aria-label="الشريحة السابقة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="slider__arrow slider__arrow--next" id="slideNext" aria-label="الشريحة التالية"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="slider__dots" id="slideDots"></div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="section section--white" id="new">
+      <div class="container">
+        <div class="row-head">
+          <h2>وصل حديثاً</h2>
+          <a href="#shop/new" class="row-head__all">عرض الكل</a>
+        </div>
+        <div class="row-scroll" id="newRow"></div>
       </div>
     </section>
 
-    <!-- TWO WORLDS -->
-    <section class="section" id="worlds">
+    <!-- SHOP BY ROOM -->
+    <section class="section" id="byroom">
       <div class="container">
-        <div class="section__head">
-          <p class="eyebrow eyebrow--sky">ماذا نقدم</p>
-          <h2>عالمان، وورشة واحدة</h2>
-          <p>نفس فريق WORX الذي يصنع المطابخ وغرف الملابس حسب الطلب، يصنع الآن مساحات خاصة للأطفال بنفس الاهتمام والإتقان.</p>
+        <div class="row-head">
+          <h2>تسوق حسب الغرفة</h2>
         </div>
-        <div class="worlds">
-          <a href="#rooms" class="world world--furniture">
-            <svg class="world__icon" viewBox="0 0 72 72" aria-hidden="true"><rect x="6" y="30" width="60" height="22" rx="8" fill="#4cb4e7"/><rect x="10" y="22" width="18" height="12" rx="6" fill="#fff"/><rect x="6" y="14" width="8" height="48" rx="4" fill="#b8875a"/><rect x="58" y="26" width="8" height="36" rx="4" fill="#b8875a"/></svg>
-            <h3>أثاث الأطفال</h3>
-            <p>سراير، سراير دورين، دواليب، مكاتب وحلول تخزين ذكية، بمقاسات غرفة طفلك.</p>
-            <span class="world__more">اكتشف الأثاث ←</span>
-          </a>
-          <a href="#custom" class="world world--play">
-            <svg class="world__icon" viewBox="0 0 72 72" aria-hidden="true"><rect x="8" y="14" width="22" height="48" rx="5" fill="#ff6b5b"/><path d="M30 18c18 0 18 36 36 40v6c-24-2-22-38-36-38z" fill="#ffc23d"/><circle cx="19" cy="28" r="5" fill="#fff"/></svg>
-            <h3>أماكن اللعب</h3>
-            <p>غرف لعب، سوفت بلاي، حوائط تسلق وزحاليق للبيوت والحضانات والنوادي والأماكن التجارية.</p>
-            <span class="world__more">اكتشف أماكن اللعب ←</span>
-          </a>
-        </div>
+        <ul class="room-tiles" id="roomTiles"></ul>
       </div>
     </section>
 
@@ -211,7 +232,8 @@
           </div>
           <div class="products" id="products"></div>
           <div class="sec-empty" id="secEmpty" hidden>
-            <p>منتجات جديدة قادمة إلى هذا القسم قريباً. أخبرنا بما تبحث عنه وسنساعدك في إيجاده.</p>
+            <p id="secSoon">منتجات جديدة قادمة إلى هذا القسم قريباً. أخبرنا بما تبحث عنه وسنساعدك في إيجاده.</p>
+            <p id="noResults" hidden>مفيش منتجات مطابقة للبحث. جرّب كلمة تانية، أو اسألنا على واتساب ونساعدك تلاقي اللي محتاجه.</p>
             <a class="btn btn--coral" id="secAsk" target="_blank" rel="noopener">اسأل عبر واتساب</a>
           </div>
         </div>

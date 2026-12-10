@@ -25,40 +25,67 @@ PAIRS = [
      'content="ألعاب تسلق، مطابخ لعب، بيوت دمى، أثاث أطفال وأماكن لعب حسب الطلب من WORX."'),
 
     # Top bar & header
-    ('<span class="topbar__label">Free delivery in Cairo · Call for a free quote</span><span class="topbar__short">Free quote</span>',
-     '<span class="topbar__label">توصيل مجاني داخل القاهرة · اتصل لعرض سعر مجاني</span><span class="topbar__short">عرض سعر مجاني</span>'),
-    ('aria-label="Open menu"', 'aria-label="فتح القائمة"'),
-
-    # Hero
-    ("<p class=\"eyebrow\">Kids' furniture · Play areas · New Cairo</p>",
-     '<p class="eyebrow">أثاث أطفال · أماكن لعب · القاهرة الجديدة</p>'),
-    ("<h1>Rooms they'll love. <em>Play they'll remember.</em></h1>",
-     '<h1>غرف يحبونها. <em>ولعب لا يُنسى.</em></h1>'),
-    ("Custom kids' rooms and play spaces, designed and built by WORX. Every piece is made to fit your space, sized for little ones and built to last through the big ones.",
-     'غرف أطفال وأماكن لعب حسب الطلب، من تصميم وتنفيذ WORX. كل قطعة مصنوعة لتناسب مساحتك، بمقاس الصغار ومتينة لتكبر معهم.'),
-    ('>Get a free quote</a>', '>احصل على عرض سعر مجاني</a>'),
-    ('>See what we make</a>', '>شاهد ما نصنعه</a>'),
-    ("aria-label=\"Illustration of a kids' loft bed with a slide, storage cubes and toy balls\"",
-     'aria-label="رسم لسرير أطفال علوي بزحليقة وصناديق تخزين وكرات"'),
-
-    # Two worlds
-    ('<p class="eyebrow eyebrow--sky">What we do</p>', '<p class="eyebrow eyebrow--sky">ماذا نقدم</p>'),
-    ('<h2>Two worlds, one workshop</h2>', '<h2>عالمان، وورشة واحدة</h2>'),
-    ('The same WORX team that builds custom kitchens and dressing rooms now makes spaces just for kids, with the same care and craftsmanship.',
-     'نفس فريق WORX الذي يصنع المطابخ وغرف الملابس حسب الطلب، يصنع الآن مساحات خاصة للأطفال بنفس الاهتمام والإتقان.'),
-    ("<h3>Kids' furniture</h3>", '<h3>أثاث الأطفال</h3>'),
-    ("Beds, bunk beds, wardrobes, desks and clever storage, made to measure for your child's room.",
-     'سراير، سراير دورين، دواليب، مكاتب وحلول تخزين ذكية، بمقاسات غرفة طفلك.'),
-    ('Explore furniture →', 'اكتشف الأثاث ←'),
-    ('<h3>Play areas</h3>', '<h3>أماكن اللعب</h3>'),
-    ('Playrooms, soft play, climbing walls and slides for homes, nurseries, clubs and businesses.',
-     'غرف لعب، سوفت بلاي، حوائط تسلق وزحاليق للبيوت والحضانات والنوادي والأماكن التجارية.'),
-    ('Explore play areas →', 'اكتشف أماكن اللعب ←'),
-
+    ('<span>Call us</span>', '<span>اتصل بنا</span>'),
+    ('<span>WhatsApp</span>', '<span>واتساب</span>'),
+    ('<span>Find us</span>', '<span>موقعنا</span>'),
+    ('<a href="ar.html" class="topbar__lang" lang="ar" hreflang="ar">عربي</a>', '<a href="index.html" class="topbar__lang" lang="en" hreflang="en">English</a>'),
     ('aria-label="WORX Kids — home"', 'aria-label="WORX Kids — الرئيسية"'),
-    ('<a href="ar.html" class="lang-switch" lang="ar" hreflang="ar">عربي</a>',
-     '<a href="index.html" class="lang-switch" lang="en" hreflang="en">English</a>'),
-    ('header__cta">Free Quote</a>', 'header__cta">عرض سعر مجاني</a>'),
+    ('aria-label="Search in"><option value="">All categories</option>', 'aria-label="البحث في"><option value="">كل الأقسام</option>'),
+    ('placeholder="What are you looking for?" aria-label="Search products"', 'placeholder="بتدور على إيه؟" aria-label="ابحث في المنتجات"'),
+    ('aria-label="Search">', 'aria-label="بحث">'),
+    ('aria-label="Contact us"', 'aria-label="تواصل معنا"'),
+    ('aria-label="Open menu"', 'aria-label="فتح القائمة"'),
+    ('aria-label="Shop"', 'aria-label="المتجر"'),
+    ('data-nav="new">New arrivals</a>', 'data-nav="new">وصل حديثاً</a>'),
+    ('class="cats__hot">Free delivery in Cairo</a>', 'class="cats__hot">توصيل مجاني داخل القاهرة</a>'),
+    ('aria-controls="dropRooms">Shop by room', 'aria-controls="dropRooms">تسوق حسب الغرفة'),
+    ('aria-controls="dropProducts">Shop by product', 'aria-controls="dropProducts">تسوق حسب المنتج'),
+    ('data-nav="beds">Beds</a>', 'data-nav="beds">سراير</a>'),
+    ('data-nav="kitchens">Play kitchens</a>', 'data-nav="kitchens">مطابخ لعب</a>'),
+    ('data-nav="wardrobes">Wardrobes</a>', 'data-nav="wardrobes">دواليب</a>'),
+    ('<li><a href="#rooms">Design a room</a></li>', '<li><a href="#rooms">صمّم غرفة</a></li>'),
+
+    # Category icons, moving strip
+    ('aria-label="Categories"', 'aria-label="الأقسام"'),
+    ('aria-label="Free delivery in Cairo · Any colour you like · Handmade in the WORX workshop"', 'aria-label="توصيل مجاني داخل القاهرة · أي لون تحبه · صناعة يدوية في ورشة WORX"'),
+    ('<span>Free delivery in Cairo</span>', '<span>توصيل مجاني داخل القاهرة</span>'),
+    ('<span>Light wood, dark wood, white or any colour you like</span>', '<span>خشب فاتح أو غامق أو أبيض أو أي لون تحبه</span>'),
+    ('<span>Handmade in the WORX workshop</span>', '<span>صناعة يدوية في ورشة WORX</span>'),
+    ('<span>Visit our showroom at Park Mall</span>', '<span>زورونا في معرضنا ببارك مول</span>'),
+    ('<span>Pay easily with InstaPay</span>', '<span>ادفع بسهولة بإنستاباي</span>'),
+
+    # Hero slider
+    ('aria-roledescription="carousel" aria-label="Featured"', 'aria-roledescription="carousel" aria-label="مختارات"'),
+    ('aria-roledescription="slide"', 'aria-roledescription="شريحة"'),
+    ("<p class=\"slide__kicker\">Kids' beds</p>", '<p class="slide__kicker">سراير أطفال</p>'),
+    ("<h1>Beds they'll <em>dream</em> in</h1>", '<h1>سراير <em>يحلمون</em> فيها</h1>'),
+    ('<p>Car beds, house beds, floor beds and cots, handmade in wood and ready in the colour you choose.</p>', '<p>سراير عربية وسراير بيت وسراير أرضية وسراير رضع، مصنوعة يدوياً من الخشب وباللون اللي تختاره.</p>'),
+    ('>Shop beds</a>', '>تسوق السراير</a>'),
+    ('class="btn btn--outline">Design a room</a>', 'class="btn btn--outline">صمّم غرفة</a>'),
+    ('alt="A boy reading on the Safari Car Bed"', 'alt="طفل يقرأ على سرير سيارة السفاري"'),
+    ('<p class="slide__kicker">Play kitchens</p>', '<p class="slide__kicker">مطابخ لعب</p>'),
+    ('<h2>Little chefs, <em>big</em> fun</h2>', '<h2>شيفات صغار، <em>ومتعة</em> كبيرة</h2>'),
+    ('<p>Wooden play kitchens with a sink, hob, oven and fridge. Now in pink and blue too.</p>', '<p>مطابخ لعب خشبية فيها حوض وموقد وفرن وثلاجة. ودلوقتي متاحة بالوردي والأزرق كمان.</p>'),
+    ('>Shop play kitchens</a>', '>تسوق مطابخ اللعب</a>'),
+    ('alt="A child cooking at the Little Chef Kitchen and Fridge Set"', 'alt="طفل يطبخ في طقم مطبخ وثلاجة الشيف الصغير"'),
+    ('<p class="slide__kicker">Climbing sets</p>', '<p class="slide__kicker">ألعاب التسلق</p>'),
+    ('<h2>Climb, slide <em>&amp;</em> rock</h2>', '<h2>تسلّق، اتزحلق <em>و</em>اتهز</h2>'),
+    ('<p>A climbing triangle, ramp and rocking arch that keep active kids busy all day.</p>', '<p>مثلث تسلق وزحليقة وقوس هزاز يخلّوا الأطفال النشيطين مشغولين طول اليوم.</p>'),
+    ('>Shop climbing sets</a>', '>تسوق ألعاب التسلق</a>'),
+    ('alt="The Climb and Slide 3-in-1 Set in a playroom"', 'alt="طقم التسلق والتزحلق ٣ في ١ في غرفة لعب"'),
+    ('<p class="slide__kicker">Nursery</p>', '<p class="slide__kicker">غرفة المولود</p>'),
+    ('<h2>A <em>cosy</em> start for your baby</h2>', '<h2>بداية <em>دافية</em> لطفلك</h2>'),
+    ('<p>Cots, cribs and changing dressers made to match, so the whole nursery fits together.</p>', '<p>سراير رضع وترابيزات تغيير متناسقة مع بعض، عشان غرفة المولود كلها تبقى طقم واحد.</p>'),
+    ('>Shop the nursery</a>', '>تسوق غرفة المولود</a>'),
+    ('alt="A mother beside the Little Nest Cot"', 'alt="أم بجانب سرير العش الصغير"'),
+    ('aria-label="Previous slide"', 'aria-label="الشريحة السابقة"'),
+    ('aria-label="Next slide"', 'aria-label="الشريحة التالية"'),
+
+    # New arrivals, shop by room
+    ('<h2>New arrivals</h2>', '<h2>وصل حديثاً</h2>'),
+    ('class="row-head__all">View all</a>', 'class="row-head__all">عرض الكل</a>'),
+    ('<h2>Shop by room</h2>', '<h2>تسوق حسب الغرفة</h2>'),
+    ('No products match your search. Try another word, or ask us on WhatsApp and we\'ll help you find it.', 'مفيش منتجات مطابقة للبحث. جرّب كلمة تانية، أو اسألنا على واتساب ونساعدك تلاقي اللي محتاجه.'),
 
     # Category names (menu, tiles, filters, product cards)
     ('>Contact<', '>تواصل معنا<'),
@@ -67,7 +94,6 @@ PAIRS = [
 
 
     # Kids' rooms
-    ("<li><a href=\"#rooms\">Kids' Rooms</a></li>", '<li><a href="#rooms">غرف الأطفال</a></li>'),
     ("<p class=\"eyebrow\">Kids' rooms &amp; furniture</p>", '<p class="eyebrow">غرف وأثاث الأطفال</p>'),
     ("<h2>Rooms we've designed for kids</h2>", '<h2>غرف صممناها للأطفال</h2>'),
     ("Every room is designed and built by the WORX team to fit the child and the space. See some of our work, then book a meeting at our showroom to design yours.",
@@ -102,8 +128,6 @@ PAIRS = [
     ('aria-label="Close photos"', 'aria-label="إغلاق الصور"'),
 
     # Shop
-    ('aria-label="Shop sections"', 'aria-label="أقسام المتجر"'),
-    ('data-nav="home">All sections<', 'data-nav="home">كل الأقسام<'),
     ('<p class="eyebrow">Shop</p>', '<p class="eyebrow">المتجر</p>'),
     ('<h2>Shop by section</h2>', '<h2>تسوق حسب القسم</h2>'),
     ('Pick a section to see its products. Add to cart, pay with InstaPay, and your order comes straight to us on WhatsApp.',

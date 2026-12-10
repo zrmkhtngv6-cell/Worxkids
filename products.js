@@ -35,15 +35,17 @@ const COLORS = [
 // Shop sections, in the order they appear. Each section has a picture in assets/img/products/.
 //   menu: true also puts the section in the menu under the logo
 //   colors: [...] sets which colours the section's products come in (default: every colour without only: true)
+//   photo: the photo in the round category icon (default: the section's first product photo)
+//   short: a short name for the round category icons under the menu
 //   furniture: true also lists it under "Ready-made kids' furniture" in the Kids' Rooms area
 const SECTIONS = [
-  { id: 'shelves', img: 'bookshelf.svg', menu: true, furniture: true, name: { en: 'Shelves & Bookcases', ar: 'رفوف ومكتبات' } },
-  { id: 'beds', img: 'house-bed.svg', menu: true, furniture: true, name: { en: "Kids' Beds", ar: 'سراير أطفال' } },
-  { id: 'wardrobes', img: 'wardrobe.svg', menu: true, furniture: true, name: { en: 'Wardrobes & Changing Tables', ar: 'دواليب وترابيزات تغيير' } },
-  { id: 'kitchens', img: 'play-kitchen.svg', menu: true, colors: ['light', 'dark', 'white', 'pink', 'blue', 'custom'], name: { en: 'Play Kitchens & Play Shops', ar: 'مطابخ ومحلات لعب' } },
-  { id: 'climbing', img: 'climbing-triangle.svg', menu: true, name: { en: 'Climbing Sets, Arches & Rockers', ar: 'ألعاب التسلق والأقواس والهزازات' } },
-  { id: 'baby', img: 'baby-toys.svg', name: { en: 'Baby & Toddler Wooden Toys', ar: 'ألعاب خشبية للرضع والأطفال الصغار' } },
-  { id: 'tables', img: 'table-chairs.svg', name: { en: "Kids' Tables, Chairs & Easels", ar: 'طاولات وكراسي وحوامل رسم للأطفال' } },
+  { id: 'shelves', photo: 'house-of-books-room.jpg', short: { en: 'Shelves', ar: 'رفوف' }, img: 'bookshelf.svg', menu: true, furniture: true, name: { en: 'Shelves & Bookcases', ar: 'رفوف ومكتبات' } },
+  { id: 'beds', photo: 'dreamland-floor-bed-room.jpg', short: { en: 'Beds', ar: 'سراير' }, img: 'house-bed.svg', menu: true, furniture: true, name: { en: "Kids' Beds", ar: 'سراير أطفال' } },
+  { id: 'wardrobes', photo: 'montessori-wardrobe-room.jpg', short: { en: 'Wardrobes', ar: 'دواليب' }, img: 'wardrobe.svg', menu: true, furniture: true, name: { en: 'Wardrobes & Changing Tables', ar: 'دواليب وترابيزات تغيير' } },
+  { id: 'kitchens', photo: 'cottage-kitchen-room.jpg', short: { en: 'Play Kitchens', ar: 'مطابخ لعب' }, img: 'play-kitchen.svg', menu: true, colors: ['light', 'dark', 'white', 'pink', 'blue', 'custom'], name: { en: 'Play Kitchens & Play Shops', ar: 'مطابخ ومحلات لعب' } },
+  { id: 'climbing', photo: 'climb-slide-set-room.jpg', short: { en: 'Climbing', ar: 'ألعاب التسلق' }, img: 'climbing-triangle.svg', menu: true, name: { en: 'Climbing Sets, Arches & Rockers', ar: 'ألعاب التسلق والأقواس والهزازات' } },
+  { id: 'baby', short: { en: 'Baby Toys', ar: 'ألعاب الرضع' }, img: 'baby-toys.svg', name: { en: 'Baby & Toddler Wooden Toys', ar: 'ألعاب خشبية للرضع والأطفال الصغار' } },
+  { id: 'tables', short: { en: 'Tables & Chairs', ar: 'طاولات وكراسي' }, img: 'table-chairs.svg', name: { en: "Kids' Tables, Chairs & Easels", ar: 'طاولات وكراسي وحوامل رسم للأطفال' } },
 ];
 
 // One entry per product.
@@ -517,4 +519,20 @@ const PRODUCTS = [
 //   { images: ['nursery-1.jpg', 'nursery-2.jpg'], title: { en: 'Nursery in New Cairo', ar: 'غرفة رضيع في التجمع' } },
 // While the list is empty, the gallery says photos are coming soon.
 const ROOMS = [
+];
+
+// Collections that mix products from different sections. They open like sections (#shop/<id>).
+//   room: true puts the collection under "Shop by room" in the menu and in the "Shop by room" tiles
+//   newest: n shows the n most recently added products (the last ones in PRODUCTS)
+const COLLECTIONS = [
+  { id: 'new', newest: 8, img: 'cottage-kitchen-room.jpg', name: { en: 'New Arrivals', ar: 'وصل حديثاً' } },
+  { id: 'nursery', room: true, img: 'little-nest-cot-room.jpg', name: { en: 'Nursery', ar: 'غرفة المولود' },
+    blurb: { en: 'Cots, cribs and changing dressers', ar: 'سراير رضع وترابيزات تغيير' },
+    products: ['little-nest-cot', 'rainbow-arch-cot', 'wavy-cloud-cot', 'scallop-crib', 'sunny-changing-dresser', 'scallop-changing-dresser', 'wave-changing-dresser', 'montessori-wardrobe', 'house-of-books'] },
+  { id: 'bedroom', room: true, img: 'safari-car-bed-room.jpg', name: { en: "Kids' Bedroom", ar: 'غرفة نوم الأطفال' },
+    blurb: { en: 'Beds, wardrobes and bookshelves', ar: 'سراير ودواليب ومكتبات' },
+    products: ['safari-car-bed', 'cozy-house-bed', 'dreamland-floor-bed', 'scallop-wardrobe', 'little-town-wardrobe', 'wave-wardrobe', 'montessori-wardrobe', 'textile-bookshelf', 'wave-shelf', 'fish-shelf'] },
+  { id: 'playroom', room: true, img: 'little-chef-set-room.jpg', name: { en: 'Playroom', ar: 'غرفة اللعب' },
+    blurb: { en: 'Play kitchens, climbing and toy storage', ar: 'مطابخ لعب وتسلق وتخزين ألعاب' },
+    products: ['little-chef-kitchen', 'little-chef-set', 'cottage-kitchen', 'climb-slide-set', 'zoo-toy-keeper', 'textile-bookshelf', 'house-of-books'] },
 ];
