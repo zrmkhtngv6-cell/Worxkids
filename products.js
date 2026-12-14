@@ -6,7 +6,7 @@
 
 const STORE = {
   // true = show "xxxx EGP" instead of prices (real prices below are kept), except for products marked showPrice: true
-  hidePrices: true,
+  hidePrices: false,
   // WhatsApp number that receives orders (international format, digits only)
   whatsapp: '201117776327',
   // Bank account customers transfer to with InstaPay. Leave accountNumber empty to send the details on WhatsApp instead.
@@ -63,7 +63,7 @@ const SECTIONS = [
 //   details optional bullet points (size, material...) for the product details window
 const PRODUCTS = [
   {
-    id: 'fish-shelf', section: 'shelves', price: 1200, showPrice: true,
+    id: 'fish-shelf', section: 'shelves', price: 1680, showPrice: true,
     images: ['fish-shelf.jpg', 'fish-shelf-wall.jpg', 'fish-shelf-size.jpg'],
     colorImages: { dark: 'fish-shelf-dark.jpg', black: 'fish-shelf-black.jpg', white: 'fish-shelf-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -73,16 +73,16 @@ const PRODUCTS = [
       ar: 'سمكة خشبية مرحة تحمل الكتب والألعاب وأغراض الرضيع. ضعها واقفة على الأرض أو علّقها على الحائط.',
     },
     long: {
-      en: "Bring a little ocean magic into your child's room. The Fish Shelf is made from natural wood, sanded smooth and shaped like a friendly fish: a pointed head, curved half-moon shelves for ribs and a tail that keeps it steady. Stand it up as a mini bookcase for picture books and favourite toys, or hang it on the wall above the crib for baby essentials. Storage and decoration in one, it suits any nursery or playroom.",
-      ar: 'أضف لمسة من سحر البحر إلى غرفة طفلك. رف السمكة مصنوع من الخشب الطبيعي بسطح ناعم، ومصمم على شكل سمكة لطيفة: رأس مدبب، ورفوف نصف دائرية كأنها الضلوع، وذيل يثبته بأمان. ضعه واقفاً كمكتبة صغيرة لكتب القصص والألعاب المفضلة، أو علّقه على الحائط فوق سرير الطفل لأغراض الرضيع. يجمع بين التخزين والديكور ويناسب أي غرفة أطفال أو غرفة لعب.',
+      en: "Bring a little ocean magic into your child's room. The Fish Shelf is made from MDF, sanded smooth and shaped like a friendly fish: a pointed head, curved half-moon shelves for ribs and a tail that keeps it steady. Stand it up as a mini bookcase for picture books and favourite toys, or hang it on the wall above the crib for baby essentials. Storage and decoration in one, it suits any nursery or playroom.",
+      ar: 'أضف لمسة من سحر البحر إلى غرفة طفلك. رف السمكة مصنوع من MDF بسطح ناعم، ومصمم على شكل سمكة لطيفة: رأس مدبب، ورفوف نصف دائرية كأنها الضلوع، وذيل يثبته بأمان. ضعه واقفاً كمكتبة صغيرة لكتب القصص والألعاب المفضلة، أو علّقه على الحائط فوق سرير الطفل لأغراض الرضيع. يجمع بين التخزين والديكور ويناسب أي غرفة أطفال أو غرفة لعب.',
     },
     details: {
-      en: ['Size (standing): 65 cm tall × 24.5 cm wide', 'Natural wood with a smooth, sanded finish', '4 curved shelves for books, toys and little treasures', 'Use it standing on the floor or mounted on the wall', 'Free delivery in Cairo'],
-      ar: ['المقاس (واقف): ارتفاع 65 سم × عرض 24.5 سم', 'خشب طبيعي بتشطيب ناعم', '4 رفوف منحنية للكتب والألعاب والأشياء الصغيرة', 'يُستخدم واقفاً على الأرض أو معلقاً على الحائط', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size (standing): 65 cm tall × 24.5 cm wide', 'Wood: MDF', '4 curved shelves for books, toys and little treasures', 'Use it standing on the floor or mounted on the wall', 'Free delivery in Cairo'],
+      ar: ['المقاس (واقف): ارتفاع 65 سم × عرض 24.5 سم', 'الخشب: MDF', '4 رفوف منحنية للكتب والألعاب والأشياء الصغيرة', 'يُستخدم واقفاً على الأرض أو معلقاً على الحائط', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'house-of-books', section: 'shelves', price: 1200, showPrice: true,
+    id: 'house-of-books', section: 'shelves', price: 1680, showPrice: true,
     images: ['house-of-books.jpg', 'house-of-books-room.jpg', 'house-of-books-size.jpg'],
     colorImages: { dark: 'house-of-books-dark.jpg', black: 'house-of-books-black.jpg', white: 'house-of-books-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -92,16 +92,16 @@ const PRODUCTS = [
       ar: 'بيت خشبي صغير لكتب طفلك المفضلة. الكتب تظهر بأغلفتها للأمام ليختار قصته بنفسه، والمقبض يجعل نقله سهلاً.',
     },
     long: {
-      en: "Make story time a habit with the House of Books. Shaped like a little house with window cut-outs and a playful scalloped edge, it keeps picture books facing forward so even the smallest readers can see the covers and choose their own story. Two compartments hold books at the front and toys or more books at the back, and the wooden handle on top makes it easy to carry from the bedroom to the living room. Made from natural pine with rounded, child-safe edges, it sits on the floor right at your child's height.",
-      ar: 'اجعل وقت القصة عادة يومية مع بيت الكتب. مصمم على شكل بيت صغير بنوافذ مفرغة وحافة متموجة مرحة، ويحفظ كتب الصور بأغلفتها للأمام ليرى حتى أصغر القراء الأغلفة ويختاروا قصتهم بأنفسهم. يحتوي على قسمين: الكتب في الأمام والألعاب أو مزيد من الكتب في الخلف، والمقبض الخشبي في الأعلى يسهّل نقله من غرفة النوم إلى غرفة المعيشة. مصنوع من خشب الصنوبر الطبيعي بحواف دائرية آمنة للأطفال، ويوضع على الأرض بارتفاع طفلك تماماً.',
+      en: "Make story time a habit with the House of Books. Shaped like a little house with window cut-outs and a playful scalloped edge, it keeps picture books facing forward so even the smallest readers can see the covers and choose their own story. Two compartments hold books at the front and toys or more books at the back, and the wooden handle on top makes it easy to carry from the bedroom to the living room. Made from MDF with rounded, child-safe edges, it sits on the floor right at your child's height.",
+      ar: 'اجعل وقت القصة عادة يومية مع بيت الكتب. مصمم على شكل بيت صغير بنوافذ مفرغة وحافة متموجة مرحة، ويحفظ كتب الصور بأغلفتها للأمام ليرى حتى أصغر القراء الأغلفة ويختاروا قصتهم بأنفسهم. يحتوي على قسمين: الكتب في الأمام والألعاب أو مزيد من الكتب في الخلف، والمقبض الخشبي في الأعلى يسهّل نقله من غرفة النوم إلى غرفة المعيشة. مصنوع من MDF بحواف دائرية آمنة للأطفال، ويوضع على الأرض بارتفاع طفلك تماماً.',
     },
     details: {
-      en: ['Size: 31.5 cm wide × 19.7 cm deep × 29.3 cm tall', 'Natural pine wood with rounded, child-safe edges', 'Two compartments for books and small toys', 'Front-facing books at your child\'s height', 'Wooden carry handle', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 31.5 سم × عمق 19.7 سم × ارتفاع 29.3 سم', 'خشب صنوبر طبيعي بحواف دائرية آمنة للأطفال', 'قسمان للكتب والألعاب الصغيرة', 'الكتب بواجهة أمامية بارتفاع طفلك', 'مقبض خشبي للحمل', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 31.5 cm wide × 19.7 cm deep × 29.3 cm tall', 'Wood: MDF', 'Two compartments for books and small toys', 'Front-facing books at your child\'s height', 'Wooden carry handle', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 31.5 سم × عمق 19.7 سم × ارتفاع 29.3 سم', 'الخشب: MDF', 'قسمان للكتب والألعاب الصغيرة', 'الكتب بواجهة أمامية بارتفاع طفلك', 'مقبض خشبي للحمل', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'wave-shelf', section: 'shelves', price: 800, showPrice: true,
+    id: 'wave-shelf', section: 'shelves', price: 1120, showPrice: true,
     images: ['wave-shelf.jpg', 'wave-shelf-room.jpg', 'wave-shelf-size.jpg'],
     colorImages: { dark: 'wave-shelf-dark.jpg', black: 'wave-shelf-black.jpg', white: 'wave-shelf-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -111,16 +111,16 @@ const PRODUCTS = [
       ar: 'رف حائط بحافة متموجة مرحة يعرض الكتب بأغلفتها للأمام. علّقه منخفضاً لتصل إليه الأيدي الصغيرة.',
     },
     long: {
-      en: "Turn your child's wall into a little library. The Wave Shelf holds picture books with their covers facing out, so children can spot their favourite story and pick it themselves, while the gentle wave along the front rail keeps books in place and adds a playful touch. Hang it low for toddlers to reach, or line up two or three for a full reading wall. It's just as lovely for displaying small toys, figures and treasures. Made from natural wood with smooth, rounded corners.",
+      en: "Turn your child's wall into a little library. The Wave Shelf holds picture books with their covers facing out, so children can spot their favourite story and pick it themselves, while the gentle wave along the front rail keeps books in place and adds a playful touch. Hang it low for toddlers to reach, or line up two or three for a full reading wall. It's just as lovely for displaying small toys, figures and treasures. Made from beech wood with smooth, rounded corners.",
       ar: 'حوّل حائط غرفة طفلك إلى مكتبة صغيرة. رف الموجة يحمل كتب الصور بأغلفتها للأمام، ليرى الأطفال قصتهم المفضلة ويختاروها بأنفسهم، بينما تحافظ الموجة الهادئة على الحافة الأمامية على ثبات الكتب وتضيف لمسة مرحة. علّقه منخفضاً ليصل إليه الصغار، أو ضع رفين أو ثلاثة بجانب بعض لحائط قراءة كامل. ويناسب أيضاً لعرض الألعاب الصغيرة والمجسمات والكنوز الصغيرة. مصنوع من الخشب الطبيعي بزوايا ناعمة ودائرية.',
     },
     details: {
-      en: ['Price is for one shelf', 'Size: 41 cm long × 8 cm deep × 10 cm tall', 'Wave-edged front rail (5 cm) keeps books in place', 'Front-facing display for books, toys and figures', 'Wall-mounted: hang it at your child\'s height', 'Natural wood with smooth, rounded corners', 'Free delivery in Cairo'],
-      ar: ['السعر لرف واحد', 'المقاس: طول 41 سم × عمق 8 سم × ارتفاع 10 سم', 'حافة أمامية متموجة (5 سم) تحافظ على ثبات الكتب', 'عرض أمامي للكتب والألعاب والمجسمات', 'يُعلّق على الحائط بارتفاع طفلك', 'خشب طبيعي بزوايا ناعمة ودائرية', 'توصيل مجاني داخل القاهرة'],
+      en: ['Price is for one shelf', 'Size: 41 cm long × 8 cm deep × 10 cm tall', 'Wave-edged front rail (5 cm) keeps books in place', 'Front-facing display for books, toys and figures', 'Wall-mounted: hang it at your child\'s height', 'Wood: Beech wood', 'Free delivery in Cairo'],
+      ar: ['السعر لرف واحد', 'المقاس: طول 41 سم × عمق 8 سم × ارتفاع 10 سم', 'حافة أمامية متموجة (5 سم) تحافظ على ثبات الكتب', 'عرض أمامي للكتب والألعاب والمجسمات', 'يُعلّق على الحائط بارتفاع طفلك', 'الخشب: خشب زان', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'textile-bookshelf', section: 'shelves', price: 2000, showPrice: true,
+    id: 'textile-bookshelf', section: 'shelves', price: 2800, showPrice: true,
     images: ['textile-bookshelf.jpg', 'textile-bookshelf-room.jpg', 'textile-bookshelf-size.jpg'],
     colorImages: { dark: 'textile-bookshelf-dark.jpg', black: 'textile-bookshelf-black.jpg', white: 'textile-bookshelf-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -130,16 +130,16 @@ const PRODUCTS = [
       ar: 'مكتبة عرض طويلة بجيوب قماشية ناعمة تُظهر غلاف كل كتاب، ليرى الصغار كل كتبهم ويختاروا بأنفسهم.',
     },
     long: {
-      en: "Give your child's books a home they can't wait to explore. The Textile Book Shelves have tiered slings of soft, cream-coloured fabric stretched across a natural wood frame, so every book faces forward and every cover is easy to see. The lower slings sit right at a toddler's reach, the fabric is gentle on book corners and little fingers, and the angled frame stands steady on the floor. It holds a whole collection of picture books in a small space, perfect for a bedroom, playroom or reading corner.",
+      en: "Give your child's books a home they can't wait to explore. The Textile Book Shelves have tiered slings of soft, cream-coloured fabric stretched across a beech wood frame, so every book faces forward and every cover is easy to see. The lower slings sit right at a toddler's reach, the fabric is gentle on book corners and little fingers, and the angled frame stands steady on the floor. It holds a whole collection of picture books in a small space, perfect for a bedroom, playroom or reading corner.",
       ar: 'امنح كتب طفلك مكاناً يتشوق لاكتشافه. رفوف الكتب القماشية فيها جيوب متدرجة من القماش الناعم بلون كريمي مشدودة على إطار من الخشب الطبيعي، فيظهر كل كتاب بواجهته ويسهل رؤية كل غلاف. الجيوب السفلية في متناول الأطفال الصغار، والقماش لطيف على أطراف الكتب والأصابع الصغيرة، والإطار المائل ثابت على الأرض. تتسع لمجموعة كاملة من كتب الصور في مساحة صغيرة، ومثالية لغرفة النوم أو غرفة اللعب أو ركن القراءة.',
     },
     details: {
-      en: ['Size: 53 cm wide × 30 cm deep × 79 cm tall', 'Tiered fabric slings keep every cover facing forward', 'Soft cream fabric, gentle on books and little fingers', 'Natural wood frame with a steady, angled stand', 'Holds a whole book collection in a small space', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 53 سم × عمق 30 سم × ارتفاع 79 سم', 'جيوب قماشية متدرجة تُظهر كل غلاف للأمام', 'قماش كريمي ناعم لطيف على الكتب والأصابع الصغيرة', 'إطار من الخشب الطبيعي بقاعدة مائلة ثابتة', 'تتسع لمجموعة كتب كاملة في مساحة صغيرة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 53 cm wide × 30 cm deep × 79 cm tall', 'Tiered fabric slings keep every cover facing forward', 'Soft cream fabric, gentle on books and little fingers', 'Wood: Beech wood', 'Holds a whole book collection in a small space', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 53 سم × عمق 30 سم × ارتفاع 79 سم', 'جيوب قماشية متدرجة تُظهر كل غلاف للأمام', 'قماش كريمي ناعم لطيف على الكتب والأصابع الصغيرة', 'الخشب: خشب زان', 'تتسع لمجموعة كتب كاملة في مساحة صغيرة', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'safari-car-bed', section: 'beds', price: 12000,
+    id: 'safari-car-bed', section: 'beds', price: 16800,
     images: ['safari-car-bed.jpg', 'safari-car-bed-room.jpg', 'safari-car-bed-size.jpg'],
     colorImages: { dark: 'safari-car-bed-dark.jpg', black: 'safari-car-bed-black.jpg', white: 'safari-car-bed-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -149,16 +149,16 @@ const PRODUCTS = [
       ar: 'سرير خشبي على شكل سيارة سفاري للمستكشفين الصغار. قريب من الأرض بجوانب عالية، ليصعدوا بأنفسهم وينامون بأمان.',
     },
     long: {
-      en: "Bedtime becomes an adventure in the Safari Car Bed. Built like an off-road explorer's car, with big round wheels, window cut-outs, a front grille and headlights, it turns the move to a big-kid bed into something your child can't wait for. It sits low to the floor so toddlers can climb in and out on their own, and the high sides keep them safely tucked in through the night. Made from smooth natural wood, it fits a standard 80 × 190 cm mattress and has room for years of bedtime stories, pretend safaris and sweet dreams.",
-      ar: 'يصبح وقت النوم مغامرة مع سرير سيارة السفاري. مصمم مثل سيارة المستكشفين في البرية، بعجلات كبيرة دائرية ونوافذ مفرغة وشبكة أمامية ومصابيح، ليجعل الانتقال إلى سرير الكبار شيئاً ينتظره طفلك بشوق. السرير قريب من الأرض ليصعد الصغار وينزلوا بأنفسهم، والجوانب العالية تحافظ عليهم بأمان طوال الليل. مصنوع من الخشب الطبيعي الناعم، ويناسب مرتبة قياسية 80 × 190 سم، ويتسع لسنوات من حكايات قبل النوم ورحلات السفاري الخيالية والأحلام الجميلة.',
+      en: "Bedtime becomes an adventure in the Safari Car Bed. Built like an off-road explorer's car, with big round wheels, window cut-outs, a front grille and headlights, it turns the move to a big-kid bed into something your child can't wait for. It sits low to the floor so toddlers can climb in and out on their own, and the high sides keep them safely tucked in through the night. Made from smooth, sturdy Aro blockboard, it fits a standard 80 × 190 cm mattress and has room for years of bedtime stories, pretend safaris and sweet dreams.",
+      ar: 'يصبح وقت النوم مغامرة مع سرير سيارة السفاري. مصمم مثل سيارة المستكشفين في البرية، بعجلات كبيرة دائرية ونوافذ مفرغة وشبكة أمامية ومصابيح، ليجعل الانتقال إلى سرير الكبار شيئاً ينتظره طفلك بشوق. السرير قريب من الأرض ليصعد الصغار وينزلوا بأنفسهم، والجوانب العالية تحافظ عليهم بأمان طوال الليل. مصنوع من كونتر أرو ناعم ومتين، ويناسب مرتبة قياسية 80 × 190 سم، ويتسع لسنوات من حكايات قبل النوم ورحلات السفاري الخيالية والأحلام الجميلة.',
     },
     details: {
-      en: ['Size: 207 cm long × 94 cm wide × 52 cm tall', 'Fits an 80 × 190 cm mattress (mattress not included)', 'Low to the floor, so toddlers can climb in by themselves', '35 cm high sides keep little ones safely in bed', 'Car details: wheels, windows, grille and headlights', 'Natural wood with smooth edges', 'Free delivery in Cairo'],
-      ar: ['المقاس: طول 207 سم × عرض 94 سم × ارتفاع 52 سم', 'يناسب مرتبة 80 × 190 سم (المرتبة غير مشمولة)', 'قريب من الأرض ليصعد الصغار بأنفسهم', 'جوانب بارتفاع 35 سم تحافظ على الطفل بأمان في السرير', 'تفاصيل السيارة: عجلات ونوافذ وشبكة أمامية ومصابيح', 'خشب طبيعي بحواف ناعمة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 207 cm long × 94 cm wide × 52 cm tall', 'Fits an 80 × 190 cm mattress (mattress not included)', 'Low to the floor, so toddlers can climb in by themselves', '35 cm high sides keep little ones safely in bed', 'Car details: wheels, windows, grille and headlights', 'Wood: Aro blockboard', 'Free delivery in Cairo'],
+      ar: ['المقاس: طول 207 سم × عرض 94 سم × ارتفاع 52 سم', 'يناسب مرتبة 80 × 190 سم (المرتبة غير مشمولة)', 'قريب من الأرض ليصعد الصغار بأنفسهم', 'جوانب بارتفاع 35 سم تحافظ على الطفل بأمان في السرير', 'تفاصيل السيارة: عجلات ونوافذ وشبكة أمامية ومصابيح', 'الخشب: كونتر أرو', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'cozy-house-bed', section: 'beds', price: 10000,
+    id: 'cozy-house-bed', section: 'beds', price: 21000,
     images: ['cozy-house-bed.jpg', 'cozy-house-bed-pink.jpg', 'cozy-house-bed-green.jpg', 'cozy-house-bed-size.jpg'],
     colorImages: { light: 'cozy-house-bed-light.jpg', dark: 'cozy-house-bed-dark.jpg', black: 'cozy-house-bed-black.jpg', white: 'cozy-house-bed-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -168,16 +168,16 @@ const PRODUCTS = [
       ar: 'سرير أرضي بأسلوب مونتيسوري بسقف على شكل بيت وسور حماية من كل الجهات. منخفض ليصعد الصغار وينزلوا بأنفسهم.',
     },
     long: {
-      en: "Give your child a little house of their own. The Cozy House Bed sits low to the floor in the Montessori style, so toddlers can climb in and out by themselves, while rails on every side keep them safe through the night. A front opening makes getting in easy, and the house-shaped roof frame is perfect for bunting, fairy lights or a soft canopy, so you can make it truly theirs. Made from natural pine with a slatted base, it is a bed your child can grow with from toddler years well into childhood.",
-      ar: 'امنح طفلك بيتاً صغيراً خاصاً به. سرير البيت الدافئ قريب من الأرض على طريقة مونتيسوري، ليصعد الصغار وينزلوا بأنفسهم، بينما يحافظ السور من كل الجهات على أمانهم طوال الليل. فتحة أمامية تسهّل الدخول، وإطار السقف على شكل بيت مثالي لتعليق الزينة أو الإضاءة أو قماش الناموسية، لتجعله خاصاً بطفلك تماماً. مصنوع من خشب الصنوبر الطبيعي بقاعدة من الشرائح الخشبية، سرير يكبر معه طفلك من سنوات الطفولة الأولى وما بعدها.',
+      en: "Give your child a little house of their own. The Cozy House Bed sits low to the floor in the Montessori style, so toddlers can climb in and out by themselves, while rails on every side keep them safe through the night. A front opening makes getting in easy, and the house-shaped roof frame is perfect for bunting, fairy lights or a soft canopy, so you can make it truly theirs. Made from beech wood with a slatted base, it is a bed your child can grow with from toddler years well into childhood.",
+      ar: 'امنح طفلك بيتاً صغيراً خاصاً به. سرير البيت الدافئ قريب من الأرض على طريقة مونتيسوري، ليصعد الصغار وينزلوا بأنفسهم، بينما يحافظ السور من كل الجهات على أمانهم طوال الليل. فتحة أمامية تسهّل الدخول، وإطار السقف على شكل بيت مثالي لتعليق الزينة أو الإضاءة أو قماش الناموسية، لتجعله خاصاً بطفلك تماماً. مصنوع من خشب الزان بقاعدة من الشرائح الخشبية، سرير يكبر معه طفلك من سنوات الطفولة الأولى وما بعدها.',
     },
     details: {
-      en: ['Size: 195 cm long × 98 cm wide × 146 cm tall', 'Fits a 90 × 190 cm mattress (mattress not included)', 'Low Montessori floor bed with a slatted base', 'Safety rails on all sides, with an opening to climb in and out', 'House-shaped roof frame, ready for bunting, lights or a canopy', 'Natural pine wood', 'Free delivery in Cairo'],
-      ar: ['المقاس: طول 195 سم × عرض 98 سم × ارتفاع 146 سم', 'يناسب مرتبة 90 × 190 سم (المرتبة غير مشمولة)', 'سرير أرضي منخفض بأسلوب مونتيسوري بقاعدة من الشرائح الخشبية', 'سور حماية من كل الجهات مع فتحة للصعود والنزول', 'إطار سقف على شكل بيت جاهز للزينة أو الإضاءة أو الناموسية', 'خشب صنوبر طبيعي', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 195 cm long × 98 cm wide × 146 cm tall', 'Fits a 90 × 190 cm mattress (mattress not included)', 'Low Montessori floor bed with a slatted base', 'Safety rails on all sides, with an opening to climb in and out', 'House-shaped roof frame, ready for bunting, lights or a canopy', 'Wood: Beech wood', 'Free delivery in Cairo'],
+      ar: ['المقاس: طول 195 سم × عرض 98 سم × ارتفاع 146 سم', 'يناسب مرتبة 90 × 190 سم (المرتبة غير مشمولة)', 'سرير أرضي منخفض بأسلوب مونتيسوري بقاعدة من الشرائح الخشبية', 'سور حماية من كل الجهات مع فتحة للصعود والنزول', 'إطار سقف على شكل بيت جاهز للزينة أو الإضاءة أو الناموسية', 'الخشب: خشب زان', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'dreamland-floor-bed', section: 'beds', price: 10000,
+    id: 'dreamland-floor-bed', section: 'beds', price: 16800,
     images: ['dreamland-floor-bed.jpg', 'dreamland-floor-bed-room.jpg', 'dreamland-floor-bed-size.jpg'],
     colorImages: { dark: 'dreamland-floor-bed-dark.jpg', black: 'dreamland-floor-bed-black.jpg', white: 'dreamland-floor-bed-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -187,16 +187,16 @@ const PRODUCTS = [
       ar: 'سرير أرضي كبير ومنخفض بأسلوب مونتيسوري بسور حماية من كل الجهات. واسع للإخوة أو للضيوف أو لأحد الوالدين وقت النوم.',
     },
     long: {
-      en: "The Dreamland Floor Bed gives little ones plenty of room to sleep, play and grow. It sits just above the floor in the Montessori style, so children can climb in and out by themselves, while rails on every side keep them safely tucked in. An opening at the front makes getting in easy. At almost a metre and a half wide, it's spacious enough for two siblings to share, for sleepovers, or for a parent to lie down for bedtime stories. Made from natural pine, it brings a calm, warm feel to any kids' room.",
-      ar: 'سرير أرض الأحلام يمنح الصغار مساحة واسعة للنوم واللعب والنمو. يرتفع قليلاً عن الأرض على طريقة مونتيسوري، ليصعد الأطفال وينزلوا بأنفسهم، بينما يحافظ السور من كل الجهات على أمانهم. فتحة في الأمام تسهّل الدخول. بعرض يقارب متراً ونصف، يتسع لأخوين معاً أو للضيوف أو لأحد الوالدين وقت حكايات قبل النوم. مصنوع من خشب الصنوبر الطبيعي، ويضيف إحساساً هادئاً ودافئاً لأي غرفة أطفال.',
+      en: "The Dreamland Floor Bed gives little ones plenty of room to sleep, play and grow. It sits just above the floor in the Montessori style, so children can climb in and out by themselves, while rails on every side keep them safely tucked in. An opening at the front makes getting in easy. At almost a metre and a half wide, it's spacious enough for two siblings to share, for sleepovers, or for a parent to lie down for bedtime stories. Made from beech wood, it brings a calm, warm feel to any kids' room.",
+      ar: 'سرير أرض الأحلام يمنح الصغار مساحة واسعة للنوم واللعب والنمو. يرتفع قليلاً عن الأرض على طريقة مونتيسوري، ليصعد الأطفال وينزلوا بأنفسهم، بينما يحافظ السور من كل الجهات على أمانهم. فتحة في الأمام تسهّل الدخول. بعرض يقارب متراً ونصف، يتسع لأخوين معاً أو للضيوف أو لأحد الوالدين وقت حكايات قبل النوم. مصنوع من خشب الزان، ويضيف إحساساً هادئاً ودافئاً لأي غرفة أطفال.',
     },
     details: {
-      en: ['Size: 197 cm long × 146 cm wide × 50 cm tall', 'Fits a 140 × 190 cm mattress (mattress not included)', 'Low Montessori floor bed, just 8 cm off the floor', 'Safety rails on all sides, with an opening to climb in and out', 'Roomy enough for siblings or a parent at bedtime', 'Natural pine wood', 'Free delivery in Cairo'],
-      ar: ['المقاس: طول 197 سم × عرض 146 سم × ارتفاع 50 سم', 'يناسب مرتبة 140 × 190 سم (المرتبة غير مشمولة)', 'سرير أرضي منخفض بأسلوب مونتيسوري، يرتفع 8 سم فقط عن الأرض', 'سور حماية من كل الجهات مع فتحة للصعود والنزول', 'واسع للإخوة أو لأحد الوالدين وقت النوم', 'خشب صنوبر طبيعي', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 197 cm long × 146 cm wide × 50 cm tall', 'Fits a 140 × 190 cm mattress (mattress not included)', 'Low Montessori floor bed, just 8 cm off the floor', 'Safety rails on all sides, with an opening to climb in and out', 'Roomy enough for siblings or a parent at bedtime', 'Wood: Beech wood', 'Free delivery in Cairo'],
+      ar: ['المقاس: طول 197 سم × عرض 146 سم × ارتفاع 50 سم', 'يناسب مرتبة 140 × 190 سم (المرتبة غير مشمولة)', 'سرير أرضي منخفض بأسلوب مونتيسوري، يرتفع 8 سم فقط عن الأرض', 'سور حماية من كل الجهات مع فتحة للصعود والنزول', 'واسع للإخوة أو لأحد الوالدين وقت النوم', 'الخشب: خشب زان', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'little-nest-cot', section: 'beds', price: 8000,
+    id: 'little-nest-cot', section: 'beds', price: 11200,
     images: ['little-nest-cot.jpg', 'little-nest-cot-room.jpg', 'little-nest-cot-size.jpg'],
     colorImages: { dark: 'little-nest-cot-dark.jpg', black: 'little-nest-cot-black.jpg', white: 'little-nest-cot-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -206,16 +206,16 @@ const PRODUCTS = [
       ar: 'سرير خشبي دافئ للرضيع بقضبان دائرية ودرجين كبيرين للتخزين أسفله، ليبقى كل ما يحتاجه طفلك في متناول يدك.',
     },
     long: {
-      en: "Welcome your baby home to the Little Nest Cot. Its solid wooden end panels and smooth, rounded rails create a calm, cosy space for sleep, and you can see your little one clearly from every side. Underneath, two deep drawers glide out to hold nappies, blankets, sheets and tiny clothes, so the nursery stays tidy and everything you need is right where you are. With its warm honey-toned wood and clean, simple lines, it fits beautifully into any nursery.",
-      ar: 'استقبل طفلك في البيت مع سرير العش الصغير. ألواحه الخشبية الصلبة على الجانبين وقضبانه الدائرية الناعمة تصنع مساحة هادئة ودافئة للنوم، وتستطيع رؤية طفلك بوضوح من كل الجهات. وفي الأسفل درجان عميقان ينزلقان بسهولة لحفظ الحفاضات والبطانيات والملايات والملابس الصغيرة، لتبقى غرفة الطفل مرتبة وكل ما تحتاجه بجانبك. بلون الخشب العسلي الدافئ وخطوطه البسيطة الأنيقة، يناسب أي غرفة أطفال.',
+      en: "Welcome your baby home to the Little Nest Cot. Its sturdy wooden end panels and smooth, rounded rails create a calm, cosy space for sleep, and you can see your little one clearly from every side. Underneath, two deep drawers glide out to hold nappies, blankets, sheets and tiny clothes, so the nursery stays tidy and everything you need is right where you are. With its warm honey-toned wood and clean, simple lines, it fits beautifully into any nursery.",
+      ar: 'استقبل طفلك في البيت مع سرير العش الصغير. ألواحه الخشبية المتينة على الجانبين وقضبانه الدائرية الناعمة تصنع مساحة هادئة ودافئة للنوم، وتستطيع رؤية طفلك بوضوح من كل الجهات. وفي الأسفل درجان عميقان ينزلقان بسهولة لحفظ الحفاضات والبطانيات والملايات والملابس الصغيرة، لتبقى غرفة الطفل مرتبة وكل ما تحتاجه بجانبك. بلون الخشب العسلي الدافئ وخطوطه البسيطة الأنيقة، يناسب أي غرفة أطفال.',
     },
     details: {
-      en: ['Size: 140 cm long × 70 cm wide × 85 cm tall', 'Two large storage drawers underneath (30 cm high)', 'Smooth, rounded rails with clear views of your baby', 'Solid wooden end panels', 'Warm honey-toned natural wood', 'Mattress not included', 'Free delivery in Cairo'],
-      ar: ['المقاس: طول 140 سم × عرض 70 سم × ارتفاع 85 سم', 'درجان كبيران للتخزين أسفل السرير (ارتفاع 30 سم)', 'قضبان دائرية ناعمة تتيح رؤية طفلك بوضوح', 'ألواح خشبية صلبة على الجانبين', 'خشب طبيعي بلون عسلي دافئ', 'المرتبة غير مشمولة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 140 cm long × 70 cm wide × 85 cm tall', 'Two large storage drawers underneath (30 cm high)', 'Smooth, rounded rails with clear views of your baby', 'Wood: Aro blockboard and beech wood', 'Mattress not included', 'Free delivery in Cairo'],
+      ar: ['المقاس: طول 140 سم × عرض 70 سم × ارتفاع 85 سم', 'درجان كبيران للتخزين أسفل السرير (ارتفاع 30 سم)', 'قضبان دائرية ناعمة تتيح رؤية طفلك بوضوح', 'الخشب: كونتر أرو وخشب زان', 'المرتبة غير مشمولة', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'rainbow-arch-cot', section: 'beds', price: 7000,
+    id: 'rainbow-arch-cot', section: 'beds', price: 12600,
     images: ['rainbow-arch-cot.jpg', 'rainbow-arch-cot-room.jpg', 'rainbow-arch-cot-size.jpg'],
     colorImages: { dark: 'rainbow-arch-cot-dark.jpg', black: 'rainbow-arch-cot-black.jpg', white: 'rainbow-arch-cot-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -225,16 +225,16 @@ const PRODUCTS = [
       ar: 'سرير خشبي حالم للرضيع بأطراف مقوسة كقوس قزح وقضبان دائرية من كل الجهات، لليالٍ هادئة في غرفة طفل جميلة.',
     },
     long: {
-      en: "Let your baby drift off under a little wooden rainbow. The Rainbow Arch Cot has gently curved, arch-shaped ends and smooth, rounded spindles on every side, so air flows freely and you can always see your little one. The tall ends give the nursery a soft, dreamy look, while the sturdy frame and steady legs keep everything safe and secure. Made from natural pine with a warm, honey-toned finish, it's a timeless piece that makes any nursery feel calm and cosy.",
-      ar: 'دع طفلك ينام تحت قوس قزح خشبي صغير. سرير قوس قزح بأطراف مقوسة بانحناء ناعم وقضبان دائرية ملساء من كل الجهات، ليتدفق الهواء بحرية وتستطيع رؤية طفلك دائماً. الأطراف العالية تمنح غرفة الطفل مظهراً ناعماً وحالماً، بينما يحافظ الإطار المتين والأرجل الثابتة على الأمان. مصنوع من خشب الصنوبر الطبيعي بلون عسلي دافئ، قطعة كلاسيكية تجعل أي غرفة أطفال هادئة ودافئة.',
+      en: "Let your baby drift off under a little wooden rainbow. The Rainbow Arch Cot has gently curved, arch-shaped ends and smooth, rounded spindles on every side, so air flows freely and you can always see your little one. The tall ends give the nursery a soft, dreamy look, while the sturdy frame and steady legs keep everything safe and secure. Made from beech wood with a warm, honey-toned finish, it's a timeless piece that makes any nursery feel calm and cosy.",
+      ar: 'دع طفلك ينام تحت قوس قزح خشبي صغير. سرير قوس قزح بأطراف مقوسة بانحناء ناعم وقضبان دائرية ملساء من كل الجهات، ليتدفق الهواء بحرية وتستطيع رؤية طفلك دائماً. الأطراف العالية تمنح غرفة الطفل مظهراً ناعماً وحالماً، بينما يحافظ الإطار المتين والأرجل الثابتة على الأمان. مصنوع من خشب الزان بلون عسلي دافئ، قطعة كلاسيكية تجعل أي غرفة أطفال هادئة ودافئة.',
     },
     details: {
-      en: ['Size: 140 cm long × 70 cm wide × 110 cm tall', 'Side rails 85 cm high', 'Rainbow-arched ends with rounded spindles', 'Open spindles all around for airflow and clear views', 'Natural pine wood with a warm honey finish', 'Mattress not included', 'Free delivery in Cairo'],
-      ar: ['المقاس: طول 140 سم × عرض 70 سم × ارتفاع 110 سم', 'ارتفاع الجوانب 85 سم', 'أطراف مقوسة كقوس قزح بقضبان دائرية', 'قضبان مفتوحة من كل الجهات لتهوية جيدة ورؤية واضحة', 'خشب صنوبر طبيعي بلون عسلي دافئ', 'المرتبة غير مشمولة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 140 cm long × 70 cm wide × 110 cm tall', 'Side rails 85 cm high', 'Rainbow-arched ends with rounded spindles', 'Open spindles all around for airflow and clear views', 'Wood: Beech wood', 'Mattress not included', 'Free delivery in Cairo'],
+      ar: ['المقاس: طول 140 سم × عرض 70 سم × ارتفاع 110 سم', 'ارتفاع الجوانب 85 سم', 'أطراف مقوسة كقوس قزح بقضبان دائرية', 'قضبان مفتوحة من كل الجهات لتهوية جيدة ورؤية واضحة', 'الخشب: خشب زان', 'المرتبة غير مشمولة', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'wavy-cloud-cot', section: 'beds', price: 8500,
+    id: 'wavy-cloud-cot', section: 'beds', price: 11900,
     images: ['wavy-cloud-cot.jpg', 'wavy-cloud-cot-room.jpg', 'wavy-cloud-cot-size.jpg'],
     colorImages: { dark: 'wavy-cloud-cot-dark.jpg', black: 'wavy-cloud-cot-black.jpg', white: 'wavy-cloud-cot-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -244,16 +244,16 @@ const PRODUCTS = [
       ar: 'سرير رضيع من الخشب الفاتح بحواف متموجة مرحة ودرج تخزين كبير أسفله للبطانيات والملايات وملابس الطفل.',
     },
     long: {
-      en: "Bring a touch of whimsy to the nursery with the Wavy Cloud Cot. Gentle wave-shaped edges run along the base and drawer, while thick rounded corner posts and smooth spindles give it a soft, friendly look. Underneath, a wide pull-out drawer with dividers keeps blankets, sheets and tiny clothes neatly organised and always within reach. Made in light natural wood, it brings a calm, airy feel to the room and gives your baby a safe, cosy place to sleep and play.",
+      en: "Bring a touch of whimsy to the nursery with the Wavy Cloud Cot. Gentle wave-shaped edges run along the base and drawer, while thick rounded corner posts and smooth spindles give it a soft, friendly look. Underneath, a wide pull-out drawer with dividers keeps blankets, sheets and tiny clothes neatly organised and always within reach. Made in light beech wood, it brings a calm, airy feel to the room and gives your baby a safe, cosy place to sleep and play.",
       ar: 'أضف لمسة من المرح إلى غرفة الطفل مع سرير الغيمة المتموجة. حواف ناعمة على شكل أمواج تمتد على القاعدة والدرج، بينما تمنحه الأعمدة الدائرية السميكة في الأركان والقضبان الملساء مظهراً ناعماً ولطيفاً. وفي الأسفل درج واسع بفواصل يحفظ البطانيات والملايات والملابس الصغيرة مرتبة وفي متناول يدك دائماً. مصنوع من الخشب الطبيعي الفاتح، يمنح الغرفة إحساساً هادئاً ومنعشاً، ويوفر لطفلك مكاناً آمناً ودافئاً للنوم واللعب.',
     },
     details: {
-      en: ['Size: 140 cm long × 75 cm wide × 95 cm tall', 'Large pull-out storage drawer (20 cm high) with dividers', 'Playful wave-shaped edges on the base and drawer', 'Rounded corner posts and smooth spindles', 'Light natural wood finish', 'Mattress not included', 'Free delivery in Cairo'],
-      ar: ['المقاس: طول 140 سم × عرض 75 سم × ارتفاع 95 سم', 'درج تخزين كبير منزلق (ارتفاع 20 سم) بفواصل', 'حواف مرحة على شكل أمواج على القاعدة والدرج', 'أعمدة أركان دائرية وقضبان ملساء', 'تشطيب خشب طبيعي فاتح', 'المرتبة غير مشمولة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 140 cm long × 75 cm wide × 95 cm tall', 'Large pull-out storage drawer (20 cm high) with dividers', 'Playful wave-shaped edges on the base and drawer', 'Rounded corner posts and smooth spindles', 'Wood: Beech wood', 'Mattress not included', 'Free delivery in Cairo'],
+      ar: ['المقاس: طول 140 سم × عرض 75 سم × ارتفاع 95 سم', 'درج تخزين كبير منزلق (ارتفاع 20 سم) بفواصل', 'حواف مرحة على شكل أمواج على القاعدة والدرج', 'أعمدة أركان دائرية وقضبان ملساء', 'الخشب: خشب زان', 'المرتبة غير مشمولة', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
-    id: 'zoo-toy-keeper', section: 'shelves', price: 1200, showPrice: true,
+    id: 'zoo-toy-keeper', section: 'shelves', price: 1680, showPrice: true,
     images: ['zoo-toy-keeper.jpg', 'zoo-toy-keeper-room.jpg', 'zoo-toy-keeper-size.jpg'],
     colorImages: { dark: 'zoo-toy-keeper-dark.jpg', black: 'zoo-toy-keeper-black.jpg', white: 'zoo-toy-keeper-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -267,13 +267,13 @@ const PRODUCTS = [
       ar: 'كل لعبة محشوة تحتاج بيتاً، وحديقة الألعاب تحوّل كومة الدمى إلى حديقة حيوانات صغيرة رائعة. إطار طويل من الخشب الطبيعي بقضبان من الحبال الناعمة يتسع لعشرات الدببة والأرانب والديناصورات، فيبعدها عن الأرض ويعرضها دائماً. يرى الأطفال كل أصدقائهم ويخرجون أي لعبة من بين القضبان أو من الفتحة العلوية، ثم يعيدونها وقت الترتيب. لافتة "OUR ZOO" المعلقة تضيف لمسة مرحة، ومساحتها الصغيرة تجعلها مناسبة لأي ركن في غرفة النوم أو غرفة اللعب.',
     },
     details: {
-      en: ['Size: 60 cm wide × 47 cm deep × 161 cm tall', 'Holds a big collection of soft toys', 'Soft cord bars: toys stay in view and are easy to reach', 'Open top for quick tidying', 'Hanging "OUR ZOO" wooden sign included', 'Natural wood frame', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 60 سم × عمق 47 سم × ارتفاع 161 سم', 'تتسع لمجموعة كبيرة من الألعاب المحشوة', 'قضبان من الحبال الناعمة: الألعاب ظاهرة وسهلة الوصول', 'فتحة علوية للترتيب السريع', 'لافتة خشبية معلقة "OUR ZOO" مشمولة', 'إطار من الخشب الطبيعي', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 60 cm wide × 47 cm deep × 161 cm tall', 'Holds a big collection of soft toys', 'Soft cord bars: toys stay in view and are easy to reach', 'Open top for quick tidying', 'Hanging "OUR ZOO" wooden sign included', 'Wood: Pine wood (mosky)', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 60 سم × عمق 47 سم × ارتفاع 161 سم', 'تتسع لمجموعة كبيرة من الألعاب المحشوة', 'قضبان من الحبال الناعمة: الألعاب ظاهرة وسهلة الوصول', 'فتحة علوية للترتيب السريع', 'لافتة خشبية معلقة "OUR ZOO" مشمولة', 'الخشب: خشب موسكي', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'montessori-wardrobe', section: 'wardrobes', price: 0,
+    id: 'montessori-wardrobe', section: 'wardrobes', price: 14000,
     images: ['montessori-wardrobe.jpg', 'montessori-wardrobe-room.jpg', 'montessori-wardrobe-size.jpg'],
     colorImages: { dark: 'montessori-wardrobe-dark.jpg', black: 'montessori-wardrobe-black.jpg', white: 'montessori-wardrobe-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -283,17 +283,17 @@ const PRODUCTS = [
       ar: 'دولاب مفتوح بارتفاع الطفل فيه عمود تعليق ورف وثلاثة أقسام ودرج كبير، ليختار الصغار ملابسهم بأنفسهم ويعيدوها إلى مكانها.',
     },
     long: {
-      en: "Help your child get dressed all by themselves. The Montessori Open Wardrobe is built at a child's height, so everything is in view and within easy reach. Hang shirts and jackets on the wooden rail, fold sweaters on the wide shelf, sort trousers, pyjamas and shoes into the three cubbies, and keep toys or extra clothes in the deep pull-out drawer below. With no doors to struggle with and smooth, rounded edges, it builds independence and makes tidy-up time easy. Made in warm natural wood, it brings a calm, orderly feel to any kids' room.",
-      ar: 'ساعد طفلك على ارتداء ملابسه بنفسه. دولاب مونتيسوري المفتوح مصمم بارتفاع الطفل، فيكون كل شيء ظاهراً وفي متناول يده. علّق القمصان والجواكت على العمود الخشبي، ورتّب البلوفرات على الرف الواسع، ونظّم البناطيل والبيجامات والأحذية في الأقسام الثلاثة، واحفظ الألعاب أو الملابس الإضافية في الدرج العميق بالأسفل. بلا أبواب صعبة الفتح وبحواف ناعمة ودائرية، يعزز الاستقلالية ويجعل وقت الترتيب سهلاً. مصنوع من الخشب الطبيعي الدافئ، ويضيف إحساساً هادئاً ومنظماً لأي غرفة أطفال.',
+      en: "Help your child get dressed all by themselves. The Montessori Open Wardrobe is built at a child's height, so everything is in view and within easy reach. Hang shirts and jackets on the wooden rail, fold sweaters on the wide shelf, sort trousers, pyjamas and shoes into the three cubbies, and keep toys or extra clothes in the deep pull-out drawer below. With no doors to struggle with and smooth, rounded edges, it builds independence and makes tidy-up time easy. Finished in warm wood tones, it brings a calm, orderly feel to any kids' room.",
+      ar: 'ساعد طفلك على ارتداء ملابسه بنفسه. دولاب مونتيسوري المفتوح مصمم بارتفاع الطفل، فيكون كل شيء ظاهراً وفي متناول يده. علّق القمصان والجواكت على العمود الخشبي، ورتّب البلوفرات على الرف الواسع، ونظّم البناطيل والبيجامات والأحذية في الأقسام الثلاثة، واحفظ الألعاب أو الملابس الإضافية في الدرج العميق بالأسفل. بلا أبواب صعبة الفتح وبحواف ناعمة ودائرية، يعزز الاستقلالية ويجعل وقت الترتيب سهلاً. بتشطيب بلون الخشب الدافئ، ويضيف إحساساً هادئاً ومنظماً لأي غرفة أطفال.',
     },
     details: {
-      en: ['Size: 80 cm wide × 40 cm deep × 130 cm tall', 'Hanging rail with 75 cm of space for clothes', 'Wide shelf plus three 25 cm cubbies', 'Deep pull-out drawer (18 cm) with an easy finger grip', 'Open design at a child\'s height, no doors', 'Natural wood with smooth, rounded edges', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 80 سم × عمق 40 سم × ارتفاع 130 سم', 'عمود تعليق بمساحة 75 سم للملابس', 'رف واسع وثلاثة أقسام بارتفاع 25 سم', 'درج عميق منزلق (18 سم) بمقبض سهل', 'تصميم مفتوح بارتفاع الطفل بدون أبواب', 'خشب طبيعي بحواف ناعمة ودائرية', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 80 cm wide × 40 cm deep × 130 cm tall', 'Hanging rail with 75 cm of space for clothes', 'Wide shelf plus three 25 cm cubbies', 'Deep pull-out drawer (18 cm) with an easy finger grip', 'Open design at a child\'s height, no doors', 'Wood: Aro blockboard', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 80 سم × عمق 40 سم × ارتفاع 130 سم', 'عمود تعليق بمساحة 75 سم للملابس', 'رف واسع وثلاثة أقسام بارتفاع 25 سم', 'درج عميق منزلق (18 سم) بمقبض سهل', 'تصميم مفتوح بارتفاع الطفل بدون أبواب', 'الخشب: كونتر أرو', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'scallop-wardrobe', section: 'wardrobes', price: 0,
+    id: 'scallop-wardrobe', section: 'wardrobes', price: 16800,
     images: ['scallop-wardrobe.jpg', 'scallop-wardrobe-room.jpg', 'scallop-wardrobe-size.jpg'],
     colorImages: { dark: 'scallop-wardrobe-dark.jpg', black: 'scallop-wardrobe-black.jpg', white: 'scallop-wardrobe-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -303,17 +303,17 @@ const PRODUCTS = [
       ar: 'دولاب ساحر ببابين وقاعدة بحواف متموجة وأرجل خشبية مخروطة، مع درجين لكل أغراض الصغار.',
     },
     long: {
-      en: "Give your child's clothes a beautiful home with the Scallop Wardrobe. Two tall doors open onto plenty of space for hanging and folded clothes, while a small drawer and a wide full-width drawer below keep socks, pyjamas and blankets neatly sorted. The soft scalloped trim, rounded wooden knobs and classic turned legs give it a sweet, timeless look that suits a nursery and still feels right as your child grows. Finished in light natural wood, it brings a calm, airy feel to any kids' room.",
-      ar: 'امنح ملابس طفلك بيتاً جميلاً مع دولاب الحواف المتموجة. بابان طويلان يفتحان على مساحة واسعة للملابس المعلقة والمطوية، بينما يحافظ درج صغير ودرج واسع بعرض الدولاب بالأسفل على ترتيب الجوارب والبيجامات والبطانيات. الحافة المتموجة الناعمة ومقابض الخشب الدائرية والأرجل المخروطة الكلاسيكية تمنحه مظهراً لطيفاً لا يبطل، يناسب غرفة الرضيع ويظل مناسباً كلما كبر طفلك. بتشطيب الخشب الطبيعي الفاتح، يضيف إحساساً هادئاً ومنعشاً لأي غرفة أطفال.',
+      en: "Give your child's clothes a beautiful home with the Scallop Wardrobe. Two tall doors open onto plenty of space for hanging and folded clothes, while a small drawer and a wide full-width drawer below keep socks, pyjamas and blankets neatly sorted. The soft scalloped trim, rounded wooden knobs and classic turned legs give it a sweet, timeless look that suits a nursery and still feels right as your child grows. Finished in a light wood tone, it brings a calm, airy feel to any kids' room.",
+      ar: 'امنح ملابس طفلك بيتاً جميلاً مع دولاب الحواف المتموجة. بابان طويلان يفتحان على مساحة واسعة للملابس المعلقة والمطوية، بينما يحافظ درج صغير ودرج واسع بعرض الدولاب بالأسفل على ترتيب الجوارب والبيجامات والبطانيات. الحافة المتموجة الناعمة ومقابض الخشب الدائرية والأرجل المخروطة الكلاسيكية تمنحه مظهراً لطيفاً لا يبطل، يناسب غرفة الرضيع ويظل مناسباً كلما كبر طفلك. بتشطيب بلون الخشب الفاتح، يضيف إحساساً هادئاً ومنعشاً لأي غرفة أطفال.',
     },
     details: {
-      en: ['Size: 100 cm wide × 55 cm deep × 160 cm tall', 'Two doors with space for hanging and folded clothes', 'One small drawer and one wide full-width drawer', 'Scalloped base trim and turned wooden legs (15 cm)', 'Rounded wooden knobs, easy for little hands', 'Light natural wood finish', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 100 سم × عمق 55 سم × ارتفاع 160 سم', 'بابان بمساحة للملابس المعلقة والمطوية', 'درج صغير ودرج واسع بعرض الدولاب', 'قاعدة بحواف متموجة وأرجل خشبية مخروطة (15 سم)', 'مقابض خشبية دائرية سهلة للأيدي الصغيرة', 'تشطيب خشب طبيعي فاتح', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 100 cm wide × 55 cm deep × 160 cm tall', 'Two doors with space for hanging and folded clothes', 'One small drawer and one wide full-width drawer', 'Scalloped base trim and turned wooden legs (15 cm)', 'Rounded wooden knobs, easy for little hands', 'Wood: Aro blockboard', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 100 سم × عمق 55 سم × ارتفاع 160 سم', 'بابان بمساحة للملابس المعلقة والمطوية', 'درج صغير ودرج واسع بعرض الدولاب', 'قاعدة بحواف متموجة وأرجل خشبية مخروطة (15 سم)', 'مقابض خشبية دائرية سهلة للأيدي الصغيرة', 'الخشب: كونتر أرو', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'little-town-wardrobe', section: 'wardrobes', price: 0,
+    id: 'little-town-wardrobe', section: 'wardrobes', price: 11200,
     images: ['little-town-wardrobe.jpg', 'little-town-wardrobe-room.jpg', 'little-town-wardrobe-size.jpg'],
     colorImages: { dark: 'little-town-wardrobe-dark.jpg', black: 'little-town-wardrobe-black.jpg', white: 'little-town-wardrobe-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -323,17 +323,17 @@ const PRODUCTS = [
       ar: 'دولاب كأنه من قصة أطفال على شكل صف من ثلاثة بيوت صغيرة، بنوافذ مفرغة تُظهر الملابس والسلال والكنوز الصغيرة بداخلها.',
     },
     long: {
-      en: "Turn your child's room into a little town. The Little Town Wardrobe is shaped like three charming townhouses standing side by side, each with its own rooftop: a rounded gable, a pointed peak and a tall chimney. Arched and square window cut-outs let little ones peek inside and see their clothes, while doors open onto hanging rails and shelves for dresses, jackets, folded clothes and baskets. It's a showpiece that makes tidying up feel like playing house. Made in light natural wood, it brings warmth and a touch of fairy-tale magic to any kids' room.",
-      ar: 'حوّل غرفة طفلك إلى بلدة صغيرة. دولاب البيوت الصغيرة على شكل ثلاثة بيوت ساحرة متجاورة، لكل منها سقفها الخاص: قمة مستديرة وأخرى مدببة ومدخنة طويلة. نوافذ مقوسة ومربعة مفرغة تتيح للصغار رؤية ملابسهم بالداخل، والأبواب تفتح على أعمدة تعليق ورفوف للفساتين والجواكت والملابس المطوية والسلال. قطعة مميزة تجعل الترتيب يبدو كلعبة البيت. مصنوع من الخشب الطبيعي الفاتح، ويضيف دفئاً ولمسة من سحر الحكايات لأي غرفة أطفال.',
+      en: "Turn your child's room into a little town. The Little Town Wardrobe is shaped like three charming townhouses standing side by side, each with its own rooftop: a rounded gable, a pointed peak and a tall chimney. Arched and square window cut-outs let little ones peek inside and see their clothes, while doors open onto hanging rails and shelves for dresses, jackets, folded clothes and baskets. It's a showpiece that makes tidying up feel like playing house. Finished in a light wood tone, it brings warmth and a touch of fairy-tale magic to any kids' room.",
+      ar: 'حوّل غرفة طفلك إلى بلدة صغيرة. دولاب البيوت الصغيرة على شكل ثلاثة بيوت ساحرة متجاورة، لكل منها سقفها الخاص: قمة مستديرة وأخرى مدببة ومدخنة طويلة. نوافذ مقوسة ومربعة مفرغة تتيح للصغار رؤية ملابسهم بالداخل، والأبواب تفتح على أعمدة تعليق ورفوف للفساتين والجواكت والملابس المطوية والسلال. قطعة مميزة تجعل الترتيب يبدو كلعبة البيت. بتشطيب بلون الخشب الفاتح، ويضيف دفئاً ولمسة من سحر الحكايات لأي غرفة أطفال.',
     },
     details: {
-      en: ['Size: 120 cm wide × 30 cm deep × 130 cm tall', 'Three house-shaped sections with different rooftops', 'Arched and square window cut-outs', 'Hanging rails and shelves inside', 'Child-friendly height', 'Light natural wood finish', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 120 سم × عمق 30 سم × ارتفاع 130 سم', 'ثلاثة أقسام على شكل بيوت بأسقف مختلفة', 'نوافذ مفرغة مقوسة ومربعة', 'أعمدة تعليق ورفوف بالداخل', 'ارتفاع مناسب للأطفال', 'تشطيب خشب طبيعي فاتح', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 120 cm wide × 30 cm deep × 130 cm tall', 'Three house-shaped sections with different rooftops', 'Arched and square window cut-outs', 'Hanging rails and shelves inside', 'Child-friendly height', 'Wood: Aro blockboard with MDF doors', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 120 سم × عمق 30 سم × ارتفاع 130 سم', 'ثلاثة أقسام على شكل بيوت بأسقف مختلفة', 'نوافذ مفرغة مقوسة ومربعة', 'أعمدة تعليق ورفوف بالداخل', 'ارتفاع مناسب للأطفال', 'الخشب: كونتر أرو وضلف MDF', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'sunny-changing-dresser', section: 'wardrobes', price: 0,
+    id: 'sunny-changing-dresser', section: 'wardrobes', price: 7000,
     images: ['sunny-dresser-2.jpg', 'sunny-dresser-2-room.jpg', 'sunny-dresser-2-size.jpg'],
     colorImages: { dark: 'sunny-dresser-2-dark.jpg', black: 'sunny-dresser-2-black.jpg', white: 'sunny-dresser-2-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -343,17 +343,17 @@ const PRODUCTS = [
       ar: 'ترابيزة تغيير للرضيع وشيفونيرة في قطعة واحدة، بصينية تغيير بحواف مرتفعة وصينية جانبية للحفاضات وأدراج ورفوف كثيرة لأغراض الطفل.',
     },
     long: {
-      en: "Make nappy changes calm and easy with the Sunny Changing Dresser. On top, a raised-edge changing tray holds a changing mat securely, with a separate side tray to keep nappies, wipes and creams right at hand. Below, four roomy drawers, two open shelves and an extra small drawer give you space for clothes, blankets, books and baskets. Later, when the changing days are over, simply lift off the tray and it becomes a lovely chest of drawers that grows with your child. Finished in warm natural wood with smooth cut-out finger grips instead of knobs, it brings a clean, cosy feel to any nursery.",
-      ar: 'اجعل تغيير الحفاض هادئاً وسهلاً مع ترابيزة التغيير المشمسة. في الأعلى صينية تغيير بحواف مرتفعة تثبّت مرتبة التغيير بأمان، مع صينية جانبية منفصلة تبقي الحفاضات والمناديل والكريمات في متناول يدك. وفي الأسفل أربعة أدراج واسعة ورفان مفتوحان ودرج صغير إضافي تمنحك مساحة للملابس والبطانيات والكتب والسلال. ولاحقاً، عندما تنتهي أيام التغيير، ارفع الصينية لتصبح شيفونيرة جميلة تكبر مع طفلك. بتشطيب الخشب الطبيعي الدافئ ومقابض مفرغة ناعمة بدلاً من المقابض البارزة، تضيف إحساساً بسيطاً ودافئاً لأي غرفة أطفال.',
+      en: "Make nappy changes calm and easy with the Sunny Changing Dresser. On top, a raised-edge changing tray holds a changing mat securely, with a separate side tray to keep nappies, wipes and creams right at hand. Below, four roomy drawers, two open shelves and an extra small drawer give you space for clothes, blankets, books and baskets. Later, when the changing days are over, simply lift off the tray and it becomes a lovely chest of drawers that grows with your child. Finished in a warm wood tone with smooth cut-out finger grips instead of knobs, it brings a clean, cosy feel to any nursery.",
+      ar: 'اجعل تغيير الحفاض هادئاً وسهلاً مع ترابيزة التغيير المشمسة. في الأعلى صينية تغيير بحواف مرتفعة تثبّت مرتبة التغيير بأمان، مع صينية جانبية منفصلة تبقي الحفاضات والمناديل والكريمات في متناول يدك. وفي الأسفل أربعة أدراج واسعة ورفان مفتوحان ودرج صغير إضافي تمنحك مساحة للملابس والبطانيات والكتب والسلال. ولاحقاً، عندما تنتهي أيام التغيير، ارفع الصينية لتصبح شيفونيرة جميلة تكبر مع طفلك. بتشطيب بلون الخشب الدافئ ومقابض مفرغة ناعمة بدلاً من المقابض البارزة، تضيف إحساساً بسيطاً ودافئاً لأي غرفة أطفال.',
     },
     details: {
-      en: ['Size: 120 cm wide × 50 cm deep × 91.5 cm tall (84.5 cm body + 7 cm tray)', 'Raised-edge changing tray (74 cm) plus a side tray for nappies and wipes', 'Four large drawers and one small drawer', 'Two open shelves (40 × 47 cm) for baskets and books', 'Turns into a regular chest of drawers later', 'Cut-out finger grips, no knobs to bump into', 'Changing mat not included', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 120 سم × عمق 50 سم × ارتفاع 91.5 سم (84.5 سم الجسم + 7 سم الصينية)', 'صينية تغيير بحواف مرتفعة (74 سم) وصينية جانبية للحفاضات والمناديل', 'أربعة أدراج كبيرة ودرج صغير', 'رفان مفتوحان (40 × 47 سم) للسلال والكتب', 'تتحول لاحقاً إلى شيفونيرة عادية', 'مقابض مفرغة بدون مقابض بارزة', 'مرتبة التغيير غير مشمولة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 120 cm wide × 50 cm deep × 91.5 cm tall (84.5 cm body + 7 cm tray)', 'Raised-edge changing tray (74 cm) plus a side tray for nappies and wipes', 'Four large drawers and one small drawer', 'Two open shelves (40 × 47 cm) for baskets and books', 'Turns into a regular chest of drawers later', 'Cut-out finger grips, no knobs to bump into', 'Changing mat not included', 'Wood: Aro blockboard', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 120 سم × عمق 50 سم × ارتفاع 91.5 سم (84.5 سم الجسم + 7 سم الصينية)', 'صينية تغيير بحواف مرتفعة (74 سم) وصينية جانبية للحفاضات والمناديل', 'أربعة أدراج كبيرة ودرج صغير', 'رفان مفتوحان (40 × 47 سم) للسلال والكتب', 'تتحول لاحقاً إلى شيفونيرة عادية', 'مقابض مفرغة بدون مقابض بارزة', 'مرتبة التغيير غير مشمولة', 'الخشب: كونتر أرو', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'scallop-changing-dresser', section: 'wardrobes', price: 0,
+    id: 'scallop-changing-dresser', section: 'wardrobes', price: 7000,
     images: ['scallop-changing-dresser.jpg', 'scallop-changing-dresser-room.jpg', 'scallop-changing-dresser-size.jpg'],
     colorImages: { dark: 'scallop-changing-dresser-dark.jpg', black: 'scallop-changing-dresser-black.jpg', white: 'scallop-changing-dresser-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -367,13 +367,13 @@ const PRODUCTS = [
       ar: 'أضف لمسة حالمة كأنها من قصة أطفال إلى غرفة الرضيع مع ترابيزة التغيير بالحواف المتموجة. صينية تغيير بحواف مرتفعة في الأعلى تثبّت مرتبة التغيير بأمان، مع صينية جانبية للحفاضات والمناديل والكريمات. خمسة أدراج واسعة ورفان مفتوحان ودرج صغير إضافي تحفظ الملابس الصغيرة والبطانيات والكتب والسلال. الحافة المتموجة الناعمة ومقابض الخشب الدائرية والأرجل المخروطة الكلاسيكية تتناسق مع دولاب الحواف المتموجة، ليكوّنا معاً طقماً جميلاً لغرفة الرضيع. وعندما تنتهي أيام التغيير، ارفع الصينية لتصبح شيفونيرة ساحرة لسنوات قادمة.',
     },
     details: {
-      en: ['Size: 120 cm wide × 50 cm deep × 85 cm tall', 'Raised-edge changing tray plus a side tray for nappies and wipes', 'Five large drawers and one small drawer', 'Two open shelves for baskets and books', 'Scalloped base trim and turned wooden legs (15 cm)', 'Matches the Scallop Wardrobe', 'Changing mat not included', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 120 سم × عمق 50 سم × ارتفاع 85 سم', 'صينية تغيير بحواف مرتفعة وصينية جانبية للحفاضات والمناديل', 'خمسة أدراج كبيرة ودرج صغير', 'رفان مفتوحان للسلال والكتب', 'قاعدة بحواف متموجة وأرجل خشبية مخروطة (15 سم)', 'متناسقة مع دولاب الحواف المتموجة', 'مرتبة التغيير غير مشمولة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 120 cm wide × 50 cm deep × 85 cm tall', 'Raised-edge changing tray plus a side tray for nappies and wipes', 'Five large drawers and one small drawer', 'Two open shelves for baskets and books', 'Scalloped base trim and turned wooden legs (15 cm)', 'Matches the Scallop Wardrobe', 'Changing mat not included', 'Wood: Aro blockboard', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 120 سم × عمق 50 سم × ارتفاع 85 سم', 'صينية تغيير بحواف مرتفعة وصينية جانبية للحفاضات والمناديل', 'خمسة أدراج كبيرة ودرج صغير', 'رفان مفتوحان للسلال والكتب', 'قاعدة بحواف متموجة وأرجل خشبية مخروطة (15 سم)', 'متناسقة مع دولاب الحواف المتموجة', 'مرتبة التغيير غير مشمولة', 'الخشب: كونتر أرو', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'little-chef-kitchen', section: 'kitchens', price: 0,
+    id: 'little-chef-kitchen', section: 'kitchens', price: 6500,
     images: ['little-chef-kitchen.jpg', 'little-chef-kitchen-room.jpg', 'little-chef-kitchen-size.jpg'],
     colorImages: { dark: 'little-chef-kitchen-dark.jpg', white: 'little-chef-kitchen-white.jpg', pink: 'little-chef-kitchen-pink.jpg', blue: 'little-chef-kitchen-blue.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -393,7 +393,7 @@ const PRODUCTS = [
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'little-chef-set', section: 'kitchens', price: 0,
+    id: 'little-chef-set', section: 'kitchens', price: 7500,
     images: ['little-chef-set.jpg', 'little-chef-set-room.jpg', 'little-chef-set-size.jpg'],
     colorImages: { dark: 'little-chef-set-dark.jpg', white: 'little-chef-set-white.jpg', pink: 'little-chef-set-pink.jpg', blue: 'little-chef-set-blue.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -413,7 +413,7 @@ const PRODUCTS = [
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'cottage-kitchen', section: 'kitchens', price: 0,
+    id: 'cottage-kitchen', section: 'kitchens', price: 5500,
     images: ['cottage-kitchen.jpg', 'cottage-kitchen-room.jpg', 'cottage-kitchen-size.jpg'],
     colorImages: { dark: 'cottage-kitchen-dark.jpg', white: 'cottage-kitchen-white.jpg', blue: 'cottage-kitchen-blue.jpg', pink: 'cottage-kitchen-pink.jpg' },
     colorNote: { en: 'The under-sink curtain colour is optional: choose any colour you like and tell us in your order.', ar: 'لون ستارة تحت الحوض اختياري: اختر اللون الذي تحبه واذكره في طلبك.' },
@@ -434,7 +434,7 @@ const PRODUCTS = [
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'scallop-crib', section: 'beds', price: 0,
+    id: 'scallop-crib', section: 'beds', price: 11900,
     images: ['scallop-crib.jpg', 'scallop-crib-room.jpg', 'scallop-crib-size.jpg'],
     colorImages: { dark: 'scallop-crib-dark.jpg', black: 'scallop-crib-black.jpg', white: 'scallop-crib-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -444,17 +444,17 @@ const PRODUCTS = [
       ar: 'سرير رضيع خشبي ناعم بأركان دائرية ودرج كبير بحواف متموجة أسفله للبطانيات وملابس الطفل، متناسق مع دولاب وترابيزة التغيير بالحواف المتموجة.',
     },
     long: {
-      en: "Give your baby a cosy, beautiful place to sleep with the Scallop Storage Crib. Thick rounded corner posts and smooth spindles on every side create a calm, safe space, and you can see your little one clearly from anywhere in the room. Underneath, a wide pull-out drawer with a scalloped front and two round knobs is divided into three sections, perfect for sheets, blankets and tiny clothes. Made in warm natural wood, it completes the Scallop collection alongside our Scallop Wardrobe and Scallop Changing Dresser for a nursery that matches beautifully.",
+      en: "Give your baby a cosy, beautiful place to sleep with the Scallop Storage Crib. Thick rounded corner posts and smooth spindles on every side create a calm, safe space, and you can see your little one clearly from anywhere in the room. Underneath, a wide pull-out drawer with a scalloped front and two round knobs is divided into three sections, perfect for sheets, blankets and tiny clothes. Made in warm beech wood, it completes the Scallop collection alongside our Scallop Wardrobe and Scallop Changing Dresser for a nursery that matches beautifully.",
       ar: 'امنح طفلك مكاناً دافئاً وجميلاً للنوم مع سرير الرضيع بالحواف المتموجة. أعمدة أركان دائرية سميكة وقضبان ملساء من كل الجهات تصنع مساحة هادئة وآمنة، وتستطيع رؤية طفلك بوضوح من أي مكان في الغرفة. وفي الأسفل درج واسع منزلق بواجهة متموجة ومقبضين دائريين، مقسّم إلى ثلاثة أقسام، مثالي للملايات والبطانيات والملابس الصغيرة. مصنوع من الخشب الطبيعي الدافئ، ويكمل مجموعة الحواف المتموجة مع الدولاب وترابيزة التغيير لغرفة طفل متناسقة وجميلة.',
     },
     details: {
-      en: ['Size: 140 cm long × 76 cm wide × 96 cm tall', 'Fits a 130 × 70 cm mattress, 10–12 cm thick (mattress not included)', 'Rail height 60 cm above the mattress base', 'Pull-out drawer (130 × 60 × 20 cm) with three sections', 'Scalloped drawer front with round wooden knobs', 'Matches the Scallop Wardrobe and Scallop Changing Dresser', 'Free delivery in Cairo'],
-      ar: ['المقاس: طول 140 سم × عرض 76 سم × ارتفاع 96 سم', 'يناسب مرتبة 130 × 70 سم بسمك 10–12 سم (المرتبة غير مشمولة)', 'ارتفاع الجوانب 60 سم فوق قاعدة المرتبة', 'درج منزلق (130 × 60 × 20 سم) بثلاثة أقسام', 'واجهة درج متموجة بمقابض خشبية دائرية', 'متناسق مع دولاب وترابيزة التغيير بالحواف المتموجة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 140 cm long × 76 cm wide × 96 cm tall', 'Fits a 130 × 70 cm mattress, 10–12 cm thick (mattress not included)', 'Rail height 60 cm above the mattress base', 'Pull-out drawer (130 × 60 × 20 cm) with three sections', 'Scalloped drawer front with round wooden knobs', 'Matches the Scallop Wardrobe and Scallop Changing Dresser', 'Wood: Beech wood', 'Free delivery in Cairo'],
+      ar: ['المقاس: طول 140 سم × عرض 76 سم × ارتفاع 96 سم', 'يناسب مرتبة 130 × 70 سم بسمك 10–12 سم (المرتبة غير مشمولة)', 'ارتفاع الجوانب 60 سم فوق قاعدة المرتبة', 'درج منزلق (130 × 60 × 20 سم) بثلاثة أقسام', 'واجهة درج متموجة بمقابض خشبية دائرية', 'متناسق مع دولاب وترابيزة التغيير بالحواف المتموجة', 'الخشب: خشب زان', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'wave-changing-dresser', section: 'wardrobes', price: 0,
+    id: 'wave-changing-dresser', section: 'wardrobes', price: 7000,
     images: ['wave-changing-dresser.jpg', 'wave-changing-dresser-room.jpg', 'wave-changing-dresser-size.jpg'],
     colorImages: { dark: 'wave-changing-dresser-dark.jpg', black: 'wave-changing-dresser-black.jpg', white: 'wave-changing-dresser-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -468,13 +468,13 @@ const PRODUCTS = [
       ar: 'بسيطة وهادئة ومصممة للأيام المزدحمة مع طفلك الصغير. ترابيزة التغيير المتموجة فيها صينية تغيير بحواف مرتفعة في الأعلى تثبّت مرتبة التغيير بأمان، مع صينية جانبية للحفاضات والمناديل والكريمات. خمسة أدراج واسعة بواجهات بسيطة بدون مقابض ورفان مفتوحان ودرج صغير إضافي تبقي الملابس والبطانيات والسلال في متناول يدك. موجة ناعمة تمتد على القاعدة فوق أرجل مخروطة كلاسيكية، لتمنحها مظهراً عصرياً ناعماً. وعندما تنتهي أيام التغيير، ارفع الصينية لتصبح شيفونيرة جميلة تكبر مع طفلك.',
     },
     details: {
-      en: ['Size: 120 cm wide × 50 cm deep × 85 cm tall', 'Raised-edge changing tray plus a side tray for nappies and wipes', 'Five large drawers and one small drawer, with handle-free fronts', 'Two open shelves for baskets and blankets', 'Wave-shaped base and turned wooden legs (15 cm)', 'Matches the Wave Wardrobe', 'Turns into a regular chest of drawers later', 'Changing mat not included', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 120 سم × عمق 50 سم × ارتفاع 85 سم', 'صينية تغيير بحواف مرتفعة وصينية جانبية للحفاضات والمناديل', 'خمسة أدراج كبيرة ودرج صغير بواجهات بدون مقابض', 'رفان مفتوحان للسلال والبطانيات', 'قاعدة متموجة وأرجل خشبية مخروطة (15 سم)', 'متناسقة مع الدولاب المتموج', 'تتحول لاحقاً إلى شيفونيرة عادية', 'مرتبة التغيير غير مشمولة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 120 cm wide × 50 cm deep × 85 cm tall', 'Raised-edge changing tray plus a side tray for nappies and wipes', 'Five large drawers and one small drawer, with handle-free fronts', 'Two open shelves for baskets and blankets', 'Wave-shaped base and turned wooden legs (15 cm)', 'Matches the Wave Wardrobe', 'Turns into a regular chest of drawers later', 'Changing mat not included', 'Wood: Aro blockboard', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 120 سم × عمق 50 سم × ارتفاع 85 سم', 'صينية تغيير بحواف مرتفعة وصينية جانبية للحفاضات والمناديل', 'خمسة أدراج كبيرة ودرج صغير بواجهات بدون مقابض', 'رفان مفتوحان للسلال والبطانيات', 'قاعدة متموجة وأرجل خشبية مخروطة (15 سم)', 'متناسقة مع الدولاب المتموج', 'تتحول لاحقاً إلى شيفونيرة عادية', 'مرتبة التغيير غير مشمولة', 'الخشب: كونتر أرو', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'wave-wardrobe', section: 'wardrobes', price: 0,
+    id: 'wave-wardrobe', section: 'wardrobes', price: 16800,
     images: ['wave-wardrobe.jpg', 'wave-wardrobe-room.jpg', 'wave-wardrobe-size.jpg'],
     colorImages: { dark: 'wave-wardrobe-dark.jpg', black: 'wave-wardrobe-black.jpg', white: 'wave-wardrobe-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -484,17 +484,17 @@ const PRODUCTS = [
       ar: 'دولاب هادئ ببابين وواجهات بسيطة بدون مقابض ودرجين وقاعدة متموجة ناعمة وأرجل مخروطة، متناسق مع ترابيزة التغيير المتموجة.',
     },
     long: {
-      en: "Simple lines and a gentle wave make the Wave Wardrobe a soft, modern home for your child's clothes. Two tall doors open onto plenty of space for hanging and folded clothes, while a small drawer and a wide full-width drawer keep socks, pyjamas and blankets neatly sorted. The handle-free fronts keep the look clean and calm, and the wave-shaped base and classic turned legs add a playful touch. Finished in light natural wood, it pairs perfectly with our Wave Changing Dresser for a nursery that matches beautifully.",
-      ar: 'خطوط بسيطة وموجة ناعمة تجعل الدولاب المتموج بيتاً عصرياً وهادئاً لملابس طفلك. بابان طويلان يفتحان على مساحة واسعة للملابس المعلقة والمطوية، بينما يحافظ درج صغير ودرج واسع بعرض الدولاب على ترتيب الجوارب والبيجامات والبطانيات. الواجهات بدون مقابض تحافظ على مظهر بسيط وهادئ، والقاعدة المتموجة والأرجل المخروطة الكلاسيكية تضيف لمسة مرحة. بتشطيب الخشب الطبيعي الفاتح، يتناسق تماماً مع ترابيزة التغيير المتموجة لغرفة طفل متناسقة وجميلة.',
+      en: "Simple lines and a gentle wave make the Wave Wardrobe a soft, modern home for your child's clothes. Two tall doors open onto plenty of space for hanging and folded clothes, while a small drawer and a wide full-width drawer keep socks, pyjamas and blankets neatly sorted. The handle-free fronts keep the look clean and calm, and the wave-shaped base and classic turned legs add a playful touch. Finished in a light wood tone, it pairs perfectly with our Wave Changing Dresser for a nursery that matches beautifully.",
+      ar: 'خطوط بسيطة وموجة ناعمة تجعل الدولاب المتموج بيتاً عصرياً وهادئاً لملابس طفلك. بابان طويلان يفتحان على مساحة واسعة للملابس المعلقة والمطوية، بينما يحافظ درج صغير ودرج واسع بعرض الدولاب على ترتيب الجوارب والبيجامات والبطانيات. الواجهات بدون مقابض تحافظ على مظهر بسيط وهادئ، والقاعدة المتموجة والأرجل المخروطة الكلاسيكية تضيف لمسة مرحة. بتشطيب بلون الخشب الفاتح، يتناسق تماماً مع ترابيزة التغيير المتموجة لغرفة طفل متناسقة وجميلة.',
     },
     details: {
-      en: ['Size: 100 cm wide × 55 cm deep × 160 cm tall', 'Two doors with space for hanging and folded clothes', 'One small drawer and one wide full-width drawer', 'Handle-free fronts for a clean look', 'Wave-shaped base and turned wooden legs (15 cm)', 'Matches the Wave Changing Dresser', 'Free delivery in Cairo'],
-      ar: ['المقاس: عرض 100 سم × عمق 55 سم × ارتفاع 160 سم', 'بابان بمساحة للملابس المعلقة والمطوية', 'درج صغير ودرج واسع بعرض الدولاب', 'واجهات بدون مقابض لمظهر بسيط', 'قاعدة متموجة وأرجل خشبية مخروطة (15 سم)', 'متناسق مع ترابيزة التغيير المتموجة', 'توصيل مجاني داخل القاهرة'],
+      en: ['Size: 100 cm wide × 55 cm deep × 160 cm tall', 'Two doors with space for hanging and folded clothes', 'One small drawer and one wide full-width drawer', 'Handle-free fronts for a clean look', 'Wave-shaped base and turned wooden legs (15 cm)', 'Matches the Wave Changing Dresser', 'Wood: Aro blockboard', 'Free delivery in Cairo'],
+      ar: ['المقاس: عرض 100 سم × عمق 55 سم × ارتفاع 160 سم', 'بابان بمساحة للملابس المعلقة والمطوية', 'درج صغير ودرج واسع بعرض الدولاب', 'واجهات بدون مقابض لمظهر بسيط', 'قاعدة متموجة وأرجل خشبية مخروطة (15 سم)', 'متناسق مع ترابيزة التغيير المتموجة', 'الخشب: كونتر أرو', 'توصيل مجاني داخل القاهرة'],
     },
   },
   {
     // price: 0 is a placeholder (shown as xxxx while prices are hidden). Set the real price before showing prices.
-    id: 'climb-slide-set', section: 'climbing', price: 0,
+    id: 'climb-slide-set', section: 'climbing', price: 8400,
     images: ['climb-slide-set.jpg', 'climb-slide-set-room.jpg', 'climb-slide-set-size.jpg'],
     colorImages: { dark: 'climb-slide-set-dark.jpg', black: 'climb-slide-set-black.jpg', white: 'climb-slide-set-white.jpg' },
     badge: { en: 'New', ar: 'جديد' },
@@ -508,8 +508,8 @@ const PRODUCTS = [
       ar: 'حوّل أي غرفة إلى ملعب داخلي. يتضمن هذا الطقم ٣ في ١ مثلث تسلق وقوس تسلق ومنحدراً بوجهين، وجه بمقابض تسلق خشبية ووجه أملس للتزحلق. علّق المنحدر على المثلث أو على القوس، أو اربط الثلاثة معاً في مسار طويل للتسلق والزحف والتزحلق. اقلب القوس ليصبح هزازاً هادئاً. كل قطعة تساعد الصغار على بناء القوة والتوازن والثقة أثناء اللعب، ويمكن إعادة ترتيب القطع مرة بعد مرة ليبقى اللعب جديداً دائماً.',
     },
     details: {
-      en: ['3 pieces: climbing triangle, climbing arch and two-sided ramp', 'Triangle: 87 × 73 cm, 76 cm tall', 'Arch: 96 × 52 cm, 50 cm tall (flips over into a rocker)', 'Ramp: 97.5 × 38.5 cm, with climbing holds on one side and a slide on the other', 'Link the pieces in different ways for new play courses', 'Natural wood with smooth, rounded edges', 'Free delivery in Cairo'],
-      ar: ['٣ قطع: مثلث تسلق وقوس تسلق ومنحدر بوجهين', 'المثلث: 87 × 73 سم، ارتفاع 76 سم', 'القوس: 96 × 52 سم، ارتفاع 50 سم (ينقلب ليصبح هزازاً)', 'المنحدر: 97.5 × 38.5 سم، بمقابض تسلق من جهة ووجه للتزحلق من الجهة الأخرى', 'اربط القطع بطرق مختلفة لمسارات لعب جديدة', 'خشب طبيعي بحواف ناعمة ودائرية', 'توصيل مجاني داخل القاهرة'],
+      en: ['3 pieces: climbing triangle, climbing arch and two-sided ramp', 'Triangle: 87 × 73 cm, 76 cm tall', 'Arch: 96 × 52 cm, 50 cm tall (flips over into a rocker)', 'Ramp: 97.5 × 38.5 cm, with climbing holds on one side and a slide on the other', 'Link the pieces in different ways for new play courses', 'Wood: 12 mm multi-layer plywood', 'Free delivery in Cairo'],
+      ar: ['٣ قطع: مثلث تسلق وقوس تسلق ومنحدر بوجهين', 'المثلث: 87 × 73 سم، ارتفاع 76 سم', 'القوس: 96 × 52 سم، ارتفاع 50 سم (ينقلب ليصبح هزازاً)', 'المنحدر: 97.5 × 38.5 سم، بمقابض تسلق من جهة ووجه للتزحلق من الجهة الأخرى', 'اربط القطع بطرق مختلفة لمسارات لعب جديدة', 'الخشب: أبلكاج طبقات 12 مم', 'توصيل مجاني داخل القاهرة'],
     },
   },
 ];
