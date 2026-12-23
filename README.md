@@ -7,7 +7,7 @@ Wooden toys, play furniture, kids' rooms and play areas by WORX. Static one-page
 - `styles.css` — styling
 - `products.js` — **store settings (WhatsApp, InstaPay address, delivery fee) and the product list with prices**
 - `script.js` — shop sections, product details, kids' rooms gallery, design-meeting booking, cart, checkout and quote form
-- `assets/img/logo.png` / `logo-light.png` — WORX Kids logo (the light version, with white "kids", is for the dark footer); `favicon.png` / `apple-touch-icon.png` — browser tab icon
+- `assets/img/logo-worx.png` — the colourful WORX letters of the logo; "kids" next to it is text in Poppins; `favicon.png` / `apple-touch-icon.png` — browser tab icon
 - `assets/img/products/` — product pictures (placeholder illustrations for now)
 
 ## How the store works
