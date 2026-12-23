@@ -262,6 +262,10 @@ if (renderShop()) requestAnimationFrame(() => $('shop').scrollIntoView());
 
 // ---------- Hero slider ----------
 (() => {
+  // Seasonal slides (data-until="YYYY-MM-DD") are taken out from that day on
+  document.querySelectorAll('.slide[data-until]').forEach(sl => {
+    if (new Date() >= new Date(sl.dataset.until + 'T00:00:00')) sl.remove();
+  });
   const slides = [...document.querySelectorAll('.slide')];
   if (!slides.length) return;
   let cur = 0;
