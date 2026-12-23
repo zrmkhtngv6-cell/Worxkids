@@ -63,6 +63,7 @@ PAIRS = [
     ('alt="Happy New Year from WORX Kids: a wooden crib with a scalloped storage drawer beside a holiday tree"', 'alt="سنة سعيدة من WORX Kids: سرير رضيع خشبي بدرج تخزين بحواف متموجة جنب شجرة العيد"'),
     ('alt="Happy New Year from WORX Kids: a wooden play kitchen with a striped awning, sink and oven"', 'alt="سنة سعيدة من WORX Kids: مطبخ لعب خشبي بمظلة مقلمة وحوض وفرن"'),
     ('alt="Happy New Year from WORX Kids: a wooden house-shaped caddy filled with books, pencils and toys"', 'alt="سنة سعيدة من WORX Kids: صندوق خشبي على شكل بيت مليان كتب وأقلام وألعاب"'),
+    ('alt="A WORX Kids nursery with a wooden crib, shelf and table, decorated for the holidays"', 'alt="غرفة أطفال من WORX Kids فيها سرير رضيع خشبي ورف وترابيزة، مزينة للأعياد"'),
     ('<span class="btn btn--coral">Shop now</span>', '<span class="btn btn--coral">تسوق الآن</span>'),
     ('<p>Car beds, house beds, floor beds and cots, handmade in wood and ready in the colour you choose.</p>', '<p>سراير عربية وسراير بيت وسراير أرضية وسراير رضع، مصنوعة يدوياً من الخشب وباللون اللي تختاره.</p>'),
     ('>Shop beds</a>', '>تسوق السراير</a>'),

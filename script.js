@@ -262,9 +262,12 @@ if (renderShop()) requestAnimationFrame(() => $('shop').scrollIntoView());
 
 // ---------- Hero slider ----------
 (() => {
-  // Seasonal slides (data-until="YYYY-MM-DD") are taken out from that day on
-  document.querySelectorAll('.slide[data-until]').forEach(sl => {
-    if (new Date() >= new Date(sl.dataset.until + 'T00:00:00')) sl.remove();
+  // Seasonal slides: data-until="YYYY-MM-DD" shows a slide until that day,
+  // data-from="YYYY-MM-DD" shows it from that day on
+  const day = d => new Date(d + 'T00:00:00');
+  document.querySelectorAll('.slide[data-until], .slide[data-from]').forEach(sl => {
+    const now = new Date();
+    if ((sl.dataset.until && now >= day(sl.dataset.until)) || (sl.dataset.from && now < day(sl.dataset.from))) sl.remove();
   });
   const slides = [...document.querySelectorAll('.slide')];
   if (!slides.length) return;
