@@ -505,3 +505,15 @@ h3 { font-size: 1.3rem; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Promo code */
+.checkout .promo { display: grid; gap: .3rem; }
+.checkout .promo > label { display: block; font-weight: 600; font-size: .92rem; }
+.promo__row { display: flex; gap: .5rem; }
+.promo__row input { flex: 1; min-width: 0; text-transform: uppercase; letter-spacing: .05em; }
+.promo__row input[readonly] { background: #fff1e6; border-color: var(--orange); }
+.promo__row .btn { flex: none; }
+.promo__msg { margin: 0; font-size: .88rem; }
+.promo__msg.is-ok { color: #2f7a4a; font-weight: 600; }
+.promo__msg.is-bad { color: #b3392b; }
+.promo__msg .link-btn { margin-inline-start: .4rem; font-weight: 400; }
